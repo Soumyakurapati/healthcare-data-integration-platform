@@ -1,0 +1,16 @@
+department,status,appointment_count
+Dermatology,Completed,314
+Neurology,Scheduled,59
+Cardiology,Completed,268
+Orthopedics,Scheduled,67
+Cardiology,Scheduled,65
+Orthopedics,Cancelled,66
+General Medicine,Cancelled,56
+General Medicine,Scheduled,54
+Neurology,Completed,280
+Cardiology,Cancelled,56
+Dermatology,Scheduled,54
+Dermatology,Cancelled,58
+General Medicine,Completed,282
+Neurology,Cancelled,62
+Orthopedics,Completed,259

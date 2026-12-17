@@ -1,0 +1,2001 @@
+appointment_id,patient_id,doctor_id,appointment_date,department,status
+A00001,P0318,D019,2026-04-07,Neurology,Completed
+A00002,P0843,D025,2026-05-27,Neurology,Completed
+A00003,P0036,D020,2025-07-11,Orthopedics,Completed
+A00004,P0447,D018,2025-09-12,Dermatology,Completed
+A00005,P0801,D015,2026-11-06,Neurology,Completed
+A00006,P0953,D008,2026-09-01,Dermatology,Completed
+A00007,P0252,D009,2025-10-22,Dermatology,Completed
+A00008,P0651,D023,2025-06-22,Cardiology,Scheduled
+A00009,P0190,D003,2025-08-04,General Medicine,Cancelled
+A00010,P0116,D003,2026-01-20,Cardiology,Scheduled
+A00011,P0354,D012,2026-02-09,Dermatology,Cancelled
+A00012,P0886,D024,2025-05-12,Orthopedics,Cancelled
+A00013,P0690,D020,2025-02-17,Dermatology,Completed
+A00014,P0490,D018,2025-12-20,Dermatology,Completed
+A00015,P0283,D017,2026-07-24,Dermatology,Completed
+A00016,P0142,D004,2025-04-19,Dermatology,Completed
+A00017,P0271,D010,2025-10-19,General Medicine,Completed
+A00018,P0153,D003,2025-04-26,Dermatology,Cancelled
+A00019,P0188,D023,2025-06-22,General Medicine,Cancelled
+A00020,P0688,D023,2026-03-14,Orthopedics,Scheduled
+A00021,P0133,D008,2025-07-24,Neurology,Scheduled
+A00022,P0048,D009,2025-07-08,Neurology,Scheduled
+A00023,P0543,D010,2026-12-12,Dermatology,Completed
+A00024,P0287,D027,2025-05-04,Orthopedics,Scheduled
+A00025,P0455,D015,2025-05-16,Cardiology,Cancelled
+A00026,P0140,D023,2026-10-26,Neurology,Scheduled
+A00027,P0210,D014,2026-01-28,General Medicine,Completed
+A00028,P0442,D021,2025-01-31,Dermatology,Completed
+A00029,P0691,D016,2025-10-31,Dermatology,Scheduled
+A00030,P0415,D009,2026-02-08,Cardiology,Completed
+A00031,P0542,D027,2025-06-30,Cardiology,Completed
+A00032,P0522,D022,2026-01-27,Neurology,Completed
+A00033,P0269,D024,2026-04-09,General Medicine,Completed
+A00034,P0280,D029,2025-06-28,Orthopedics,Completed
+A00035,P0426,D008,2026-08-04,Dermatology,Scheduled
+A00036,P0033,D003,2025-11-20,Orthopedics,Scheduled
+A00037,P0686,D018,2026-11-19,Orthopedics,Scheduled
+A00038,P0615,D010,2025-03-04,Dermatology,Completed
+A00039,P0307,D014,2025-08-20,General Medicine,Completed
+A00040,P0374,D008,2026-05-30,Orthopedics,Completed
+A00041,P0329,D012,2026-10-01,Orthopedics,Completed
+A00042,P0652,D012,2025-06-08,General Medicine,Completed
+A00043,P0760,D011,2026-12-01,Neurology,Cancelled
+A00044,P0109,D023,2025-05-19,General Medicine,Scheduled
+A00045,P0414,D018,2025-10-25,Orthopedics,Completed
+A00046,P0014,D015,2025-08-13,General Medicine,Completed
+A00047,P0453,D004,2025-10-30,Orthopedics,Completed
+A00048,P0249,D018,2026-10-07,Dermatology,Completed
+A00049,P0336,D006,2026-06-08,Neurology,Completed
+A00050,P0457,D010,2026-07-23,Dermatology,Completed
+A00051,P0324,D013,2025-07-01,Neurology,Completed
+A00052,P0395,D005,2026-11-08,Dermatology,Completed
+A00053,P0765,D012,2025-11-07,Dermatology,Cancelled
+A00054,P0811,D009,2026-04-11,Orthopedics,Completed
+A00055,P0006,D026,2026-05-14,Orthopedics,Completed
+A00056,P0378,D026,2026-04-19,Neurology,Completed
+A00057,P0847,D001,2026-03-06,Dermatology,Completed
+A00058,P0531,D019,2025-12-09,Orthopedics,Completed
+A00059,P0206,D020,2026-04-08,Orthopedics,Cancelled
+A00060,P0594,D012,2026-10-09,Cardiology,Scheduled
+A00061,P0145,D015,2025-10-06,Cardiology,Completed
+A00062,P0022,D024,2025-12-31,Cardiology,Completed
+A00063,P0633,D012,2025-05-09,General Medicine,Completed
+A00064,P0516,D002,2025-09-11,General Medicine,Completed
+A00065,P0757,D012,2026-07-06,Cardiology,Completed
+A00066,P0345,D008,2026-04-03,Cardiology,Scheduled
+A00067,P0855,D012,2025-05-31,Dermatology,Completed
+A00068,P0422,D007,2026-01-25,Orthopedics,Completed
+A00069,P0739,D005,2026-08-03,Neurology,Completed
+A00070,P0101,D030,2025-03-30,Dermatology,Completed
+A00071,P0098,D004,2025-02-14,Neurology,Scheduled
+A00072,P0783,D022,2025-10-08,Cardiology,Completed
+A00073,P0834,D022,2026-04-14,Neurology,Completed
+A00074,P0943,D019,2025-08-12,General Medicine,Completed
+A00075,P0325,D028,2026-08-10,Dermatology,Cancelled
+A00076,P0023,D001,2026-08-28,Cardiology,Completed
+A00077,P0980,D010,2026-01-16,Orthopedics,Completed
+A00078,P0602,D006,2025-09-28,General Medicine,Completed
+A00079,P0248,D018,2025-01-30,General Medicine,Completed
+A00080,P0764,D020,2026-08-10,Dermatology,Scheduled
+A00081,P0904,D027,2026-10-02,Cardiology,Completed
+A00082,P0285,D012,2025-11-12,Neurology,Completed
+A00083,P0770,D008,2026-01-04,Neurology,Completed
+A00084,P0788,D028,2026-06-22,Cardiology,Completed
+A00085,P0502,D021,2026-05-12,Cardiology,Completed
+A00086,P0633,D023,2025-04-07,Neurology,Cancelled
+A00087,P0270,D014,2026-04-26,Orthopedics,Completed
+A00088,P0930,D014,2026-10-23,Neurology,Completed
+A00089,P0984,D012,2026-06-20,Orthopedics,Completed
+A00090,P0982,D023,2025-12-10,Neurology,Cancelled
+A00091,P0738,D007,2026-01-09,Cardiology,Completed
+A00092,P0043,D030,2025-07-05,General Medicine,Completed
+A00093,P0367,D006,2026-04-17,Orthopedics,Completed
+A00094,P0445,D014,2025-06-22,Neurology,Completed
+A00095,P0960,D010,2025-09-02,General Medicine,Scheduled
+A00096,P0547,D020,2025-07-09,General Medicine,Completed
+A00097,P0537,D021,2025-08-28,General Medicine,Completed
+A00098,P0147,D028,2025-09-19,Cardiology,Completed
+A00099,P0794,D024,2025-03-01,Dermatology,Completed
+A00100,P0337,D008,2026-05-28,General Medicine,Completed
+A00101,P0092,D007,2025-11-11,General Medicine,Completed
+A00102,P0988,D027,2026-11-10,Neurology,Completed
+A00103,P0191,D015,2025-05-10,General Medicine,Cancelled
+A00104,P0017,D003,2026-04-23,Orthopedics,Cancelled
+A00105,P0078,D025,2025-05-08,Orthopedics,Completed
+A00106,P0453,D020,2026-01-26,Orthopedics,Scheduled
+A00107,P0103,D001,2025-12-17,Dermatology,Scheduled
+A00108,P0843,D024,2025-11-17,Cardiology,Completed
+A00109,P0513,D019,2026-04-13,Orthopedics,Completed
+A00110,P0324,D019,2026-08-15,General Medicine,Completed
+A00111,P0004,D026,2025-08-15,Orthopedics,Completed
+A00112,P0480,D015,2026-08-30,Neurology,Completed
+A00113,P0152,D014,2025-05-12,Cardiology,Completed
+A00114,P0979,D019,2025-07-29,Orthopedics,Scheduled
+A00115,P0292,D006,2025-08-10,Dermatology,Completed
+A00116,P0475,D005,2026-11-12,Orthopedics,Cancelled
+A00117,P0019,D026,2025-03-26,General Medicine,Completed
+A00118,P0131,D007,2025-10-10,Dermatology,Completed
+A00119,P0208,D016,2025-10-31,Orthopedics,Scheduled
+A00120,P0052,D009,2026-07-26,Cardiology,Completed
+A00121,P0726,D007,2025-12-13,Orthopedics,Completed
+A00122,P0946,D018,2026-11-22,Cardiology,Completed
+A00123,P0986,D025,2026-06-13,Dermatology,Completed
+A00124,P0266,D014,2026-05-18,Cardiology,Completed
+A00125,P0789,D005,2026-06-22,General Medicine,Completed
+A00126,P0505,D008,2025-04-26,Neurology,Completed
+A00127,P0046,D005,2025-11-17,Orthopedics,Completed
+A00128,P0091,D027,2026-02-23,Cardiology,Completed
+A00129,P0548,D010,2025-05-29,Neurology,Completed
+A00130,P0424,D012,2025-03-26,General Medicine,Completed
+A00131,P0009,D003,2025-04-07,Neurology,Completed
+A00132,P0931,D014,2026-07-18,Orthopedics,Completed
+A00133,P0731,D028,2026-04-15,General Medicine,Cancelled
+A00134,P0503,D013,2025-07-20,Dermatology,Completed
+A00135,P0987,D020,2026-06-11,Cardiology,Completed
+A00136,P0972,D006,2026-05-12,Neurology,Completed
+A00137,P0974,D005,2026-08-06,Neurology,Scheduled
+A00138,P0259,D022,2026-10-12,Neurology,Completed
+A00139,P0881,D002,2026-09-22,Neurology,Completed
+A00140,P0505,D014,2025-05-10,Orthopedics,Completed
+A00141,P0727,D010,2026-07-04,Neurology,Completed
+A00142,P0860,D001,2025-10-08,Neurology,Completed
+A00143,P0164,D016,2025-10-15,Orthopedics,Completed
+A00144,P0449,D029,2026-04-08,Neurology,Completed
+A00145,P0129,D003,2026-03-06,Neurology,Completed
+A00146,P0280,D025,2025-10-27,Orthopedics,Completed
+A00147,P0414,D017,2026-12-15,General Medicine,Cancelled
+A00148,P0856,D022,2025-05-05,Orthopedics,Completed
+A00149,P0863,D003,2025-03-11,Orthopedics,Scheduled
+A00150,P0390,D027,2025-01-21,General Medicine,Cancelled
+A00151,P0330,D001,2026-08-05,Dermatology,Cancelled
+A00152,P0531,D028,2025-10-18,Neurology,Cancelled
+A00153,P0912,D020,2025-11-09,Neurology,Completed
+A00154,P0977,D011,2026-04-09,Orthopedics,Completed
+A00155,P0227,D001,2025-11-07,Orthopedics,Completed
+A00156,P0187,D019,2026-02-14,Cardiology,Completed
+A00157,P0707,D003,2025-02-11,Cardiology,Completed
+A00158,P0302,D019,2025-04-22,Neurology,Completed
+A00159,P0200,D024,2026-10-28,General Medicine,Completed
+A00160,P0032,D009,2025-11-18,Dermatology,Scheduled
+A00161,P0404,D008,2025-04-30,General Medicine,Completed
+A00162,P0392,D007,2025-09-21,Cardiology,Completed
+A00163,P0564,D007,2025-08-28,Orthopedics,Completed
+A00164,P0201,D004,2025-07-15,Orthopedics,Completed
+A00165,P0715,D008,2025-07-29,Orthopedics,Scheduled
+A00166,P0681,D020,2026-06-05,Orthopedics,Completed
+A00167,P0463,D010,2025-03-18,Neurology,Completed
+A00168,P0182,D024,2025-08-10,Cardiology,Completed
+A00169,P0507,D025,2025-12-01,General Medicine,Completed
+A00170,P0675,D023,2026-01-21,General Medicine,Completed
+A00171,P0373,D017,2026-09-21,Cardiology,Scheduled
+A00172,P0264,D010,2026-10-22,Orthopedics,Completed
+A00173,P0507,D028,2025-08-01,Orthopedics,Completed
+A00174,P0356,D007,2026-01-21,Dermatology,Completed
+A00175,P0401,D014,2025-01-16,General Medicine,Completed
+A00176,P0349,D014,2026-03-17,Orthopedics,Scheduled
+A00177,P0304,D023,2025-04-20,Dermatology,Cancelled
+A00178,P0717,D017,2025-02-22,General Medicine,Completed
+A00179,P0461,D024,2026-04-25,General Medicine,Completed
+A00180,P0467,D028,2025-05-08,Neurology,Completed
+A00181,P0654,D012,2025-12-07,General Medicine,Completed
+A00182,P0362,D027,2025-03-14,Orthopedics,Completed
+A00183,P0102,D006,2026-06-17,Cardiology,Cancelled
+A00184,P0853,D028,2026-07-01,Dermatology,Completed
+A00185,P0056,D006,2026-02-15,General Medicine,Completed
+A00186,P0572,D026,2026-08-20,Neurology,Cancelled
+A00187,P0266,D012,2025-11-08,Orthopedics,Cancelled
+A00188,P0214,D029,2025-05-14,Neurology,Completed
+A00189,P0042,D004,2025-04-19,Cardiology,Completed
+A00190,P0901,D014,2025-06-06,General Medicine,Completed
+A00191,P0430,D028,2025-05-24,Cardiology,Cancelled
+A00192,P0343,D002,2025-08-19,Orthopedics,Completed
+A00193,P0742,D008,2025-06-03,Cardiology,Completed
+A00194,P0039,D003,2026-02-27,Dermatology,Completed
+A00195,P0565,D010,2025-04-16,General Medicine,Completed
+A00196,P0495,D012,2026-03-20,Dermatology,Completed
+A00197,P0554,D019,2025-08-27,Dermatology,Cancelled
+A00198,P0124,D008,2026-05-06,General Medicine,Completed
+A00199,P0953,D005,2026-01-02,General Medicine,Completed
+A00200,P0239,D006,2026-10-09,General Medicine,Scheduled
+A00201,P0679,D029,2025-11-11,Neurology,Completed
+A00202,P0748,D029,2025-07-30,Orthopedics,Completed
+A00203,P0344,D007,2026-02-25,General Medicine,Completed
+A00204,P0131,D006,2026-04-16,Neurology,Completed
+A00205,P0297,D002,2025-11-10,Dermatology,Completed
+A00206,P0807,D029,2026-02-04,Cardiology,Completed
+A00207,P0907,D022,2025-12-03,General Medicine,Completed
+A00208,P0937,D023,2025-08-07,Dermatology,Completed
+A00209,P0227,D009,2025-08-12,Dermatology,Completed
+A00210,P0607,D020,2026-10-10,General Medicine,Cancelled
+A00211,P0152,D002,2026-04-28,Neurology,Completed
+A00212,P0711,D021,2025-03-10,Orthopedics,Cancelled
+A00213,P0416,D018,2026-11-18,General Medicine,Completed
+A00214,P0714,D010,2026-05-24,Cardiology,Completed
+A00215,P0686,D022,2025-02-05,General Medicine,Completed
+A00216,P0993,D020,2026-06-04,Neurology,Completed
+A00217,P0489,D014,2026-02-25,Orthopedics,Completed
+A00218,P0342,D006,2026-10-16,Orthopedics,Completed
+A00219,P0527,D001,2025-12-16,Dermatology,Completed
+A00220,P0163,D029,2026-01-06,General Medicine,Completed
+A00221,P0112,D009,2025-08-13,Neurology,Completed
+A00222,P0520,D010,2025-08-18,Cardiology,Completed
+A00223,P0826,D021,2026-03-18,Orthopedics,Completed
+A00224,P0534,D008,2026-08-15,Dermatology,Completed
+A00225,P0782,D012,2026-09-28,Dermatology,Completed
+A00226,P0178,D022,2026-07-05,Dermatology,Completed
+A00227,P0450,D018,2026-03-12,Neurology,Completed
+A00228,P0614,D020,2025-12-24,General Medicine,Completed
+A00229,P0348,D001,2025-08-31,Cardiology,Completed
+A00230,P0015,D014,2026-07-03,Cardiology,Completed
+A00231,P0074,D015,2025-08-16,Cardiology,Scheduled
+A00232,P0928,D019,2025-07-11,General Medicine,Completed
+A00233,P0606,D005,2026-09-12,Cardiology,Cancelled
+A00234,P0265,D005,2026-02-25,Dermatology,Completed
+A00235,P0259,D023,2025-09-10,General Medicine,Completed
+A00236,P0040,D021,2026-09-10,Dermatology,Completed
+A00237,P0945,D025,2026-11-19,General Medicine,Completed
+A00238,P0109,D009,2025-08-16,Cardiology,Completed
+A00239,P0760,D030,2026-01-08,Orthopedics,Cancelled
+A00240,P0241,D009,2025-12-12,Orthopedics,Completed
+A00241,P0336,D020,2026-05-16,Dermatology,Completed
+A00242,P0274,D005,2026-11-11,Dermatology,Completed
+A00243,P0825,D028,2026-01-27,Orthopedics,Completed
+A00244,P0033,D010,2026-07-24,Neurology,Cancelled
+A00245,P0353,D025,2026-03-02,Cardiology,Completed
+A00246,P0280,D010,2026-09-26,Orthopedics,Completed
+A00247,P0273,D024,2025-10-16,Neurology,Scheduled
+A00248,P0193,D014,2025-10-03,Orthopedics,Scheduled
+A00249,P0913,D002,2025-10-29,Dermatology,Completed
+A00250,P0379,D006,2026-12-13,Orthopedics,Completed
+A00251,P0419,D021,2026-03-13,Orthopedics,Cancelled
+A00252,P0386,D006,2025-04-19,Cardiology,Completed
+A00253,P0981,D009,2025-01-30,Dermatology,Completed
+A00254,P0340,D017,2026-01-06,Orthopedics,Completed
+A00255,P0342,D008,2026-07-30,Cardiology,Scheduled
+A00256,P0328,D004,2025-12-09,Neurology,Scheduled
+A00257,P0327,D019,2026-02-04,Dermatology,Completed
+A00258,P0090,D021,2026-07-25,General Medicine,Completed
+A00259,P0605,D022,2026-01-04,Orthopedics,Completed
+A00260,P0026,D029,2026-10-11,General Medicine,Completed
+A00261,P0226,D004,2026-04-01,Cardiology,Scheduled
+A00262,P0203,D013,2026-06-07,Neurology,Completed
+A00263,P0292,D008,2026-07-12,General Medicine,Completed
+A00264,P0757,D028,2026-03-24,Cardiology,Cancelled
+A00265,P0600,D017,2025-02-05,Dermatology,Completed
+A00266,P0991,D003,2025-11-02,Neurology,Cancelled
+A00267,P0352,D021,2025-04-12,Neurology,Completed
+A00268,P0929,D002,2025-12-31,Orthopedics,Cancelled
+A00269,P0045,D009,2025-04-13,Neurology,Completed
+A00270,P0505,D022,2025-12-30,General Medicine,Completed
+A00271,P0799,D016,2025-09-03,General Medicine,Completed
+A00272,P0532,D023,2025-01-15,Orthopedics,Completed
+A00273,P0934,D018,2025-03-31,Orthopedics,Completed
+A00274,P0315,D026,2025-12-26,Cardiology,Completed
+A00275,P0034,D017,2025-02-26,Neurology,Completed
+A00276,P0774,D002,2026-09-04,Cardiology,Cancelled
+A00277,P0069,D003,2026-06-26,General Medicine,Completed
+A00278,P0765,D024,2026-05-22,Neurology,Completed
+A00279,P0734,D002,2025-05-03,Neurology,Cancelled
+A00280,P0845,D012,2026-07-23,General Medicine,Completed
+A00281,P0479,D001,2026-03-30,Dermatology,Cancelled
+A00282,P0896,D010,2025-10-06,Dermatology,Completed
+A00283,P0170,D018,2025-01-01,Cardiology,Completed
+A00284,P0435,D006,2026-01-13,Orthopedics,Completed
+A00285,P0122,D014,2026-07-23,Orthopedics,Cancelled
+A00286,P0767,D030,2025-01-24,Neurology,Completed
+A00287,P0715,D003,2025-02-07,Dermatology,Completed
+A00288,P0807,D002,2025-10-01,General Medicine,Scheduled
+A00289,P0765,D009,2026-01-01,Neurology,Completed
+A00290,P0309,D025,2025-12-05,Neurology,Scheduled
+A00291,P0069,D013,2025-11-01,Neurology,Cancelled
+A00292,P0930,D020,2025-07-02,General Medicine,Scheduled
+A00293,P0493,D002,2025-02-12,Cardiology,Scheduled
+A00294,P0095,D023,2025-01-23,General Medicine,Scheduled
+A00295,P0928,D003,2025-03-12,Dermatology,Completed
+A00296,P0995,D022,2026-05-08,Orthopedics,Cancelled
+A00297,P0446,D005,2026-07-16,Orthopedics,Cancelled
+A00298,P0771,D026,2025-11-07,General Medicine,Completed
+A00299,P0037,D009,2025-02-25,Dermatology,Completed
+A00300,P0094,D006,2025-10-24,Neurology,Scheduled
+A00301,P0277,D011,2026-12-05,Cardiology,Completed
+A00302,P0657,D001,2025-06-28,Dermatology,Completed
+A00303,P0134,D005,2025-12-17,Cardiology,Completed
+A00304,P0035,D018,2026-01-20,Cardiology,Completed
+A00305,P0669,D010,2025-08-24,General Medicine,Cancelled
+A00306,P0771,D011,2025-11-09,Orthopedics,Completed
+A00307,P0740,D025,2025-12-03,Dermatology,Completed
+A00308,P0800,D004,2025-12-05,Neurology,Cancelled
+A00309,P0803,D012,2026-05-28,Cardiology,Completed
+A00310,P0603,D006,2026-02-19,Cardiology,Cancelled
+A00311,P0520,D015,2025-02-08,Neurology,Completed
+A00312,P0857,D010,2025-01-05,Cardiology,Cancelled
+A00313,P0349,D002,2025-10-21,Orthopedics,Scheduled
+A00314,P0098,D003,2026-10-11,Neurology,Completed
+A00315,P0752,D026,2025-01-27,Orthopedics,Completed
+A00316,P0276,D002,2025-02-20,Orthopedics,Completed
+A00317,P0979,D024,2026-04-30,Neurology,Completed
+A00318,P0415,D028,2025-11-18,Orthopedics,Cancelled
+A00319,P0852,D014,2025-06-14,Cardiology,Completed
+A00320,P0043,D010,2025-05-29,Neurology,Completed
+A00321,P0660,D024,2026-04-20,General Medicine,Completed
+A00322,P0449,D030,2026-01-09,General Medicine,Completed
+A00323,P0463,D004,2026-04-01,Orthopedics,Scheduled
+A00324,P0266,D029,2025-07-20,General Medicine,Completed
+A00325,P0972,D029,2026-01-11,Orthopedics,Completed
+A00326,P0393,D005,2026-09-07,Cardiology,Completed
+A00327,P0851,D002,2025-08-15,General Medicine,Cancelled
+A00328,P0426,D022,2025-10-11,Orthopedics,Completed
+A00329,P0049,D003,2025-04-27,Dermatology,Completed
+A00330,P0880,D019,2026-04-02,Dermatology,Completed
+A00331,P0186,D002,2025-01-24,Neurology,Completed
+A00332,P0271,D021,2025-06-27,Dermatology,Scheduled
+A00333,P0862,D007,2026-05-25,Orthopedics,Completed
+A00334,P0894,D003,2025-01-14,Neurology,Completed
+A00335,P0917,D002,2026-12-08,Neurology,Cancelled
+A00336,P0426,D006,2025-10-16,Dermatology,Completed
+A00337,P0757,D017,2025-10-12,Neurology,Completed
+A00338,P0328,D003,2026-01-19,Cardiology,Completed
+A00339,P0741,D025,2026-04-02,General Medicine,Completed
+A00340,P0503,D019,2025-11-25,Neurology,Cancelled
+A00341,P0052,D009,2026-09-24,Dermatology,Scheduled
+A00342,P0418,D030,2026-11-18,Dermatology,Scheduled
+A00343,P0468,D020,2025-05-24,General Medicine,Scheduled
+A00344,P0258,D021,2026-05-20,Dermatology,Completed
+A00345,P0375,D006,2025-08-03,Dermatology,Completed
+A00346,P0503,D022,2026-12-12,General Medicine,Completed
+A00347,P0050,D017,2025-06-30,General Medicine,Scheduled
+A00348,P0152,D030,2025-07-30,Cardiology,Cancelled
+A00349,P0767,D015,2026-05-25,Dermatology,Completed
+A00350,P0352,D021,2026-07-18,Cardiology,Completed
+A00351,P0609,D011,2025-04-02,General Medicine,Cancelled
+A00352,P0566,D002,2026-02-01,Cardiology,Scheduled
+A00353,P0552,D004,2025-09-04,Neurology,Cancelled
+A00354,P0414,D027,2026-03-13,Cardiology,Completed
+A00355,P0484,D023,2026-02-02,Dermatology,Completed
+A00356,P0824,D011,2026-12-05,Cardiology,Completed
+A00357,P0966,D021,2026-10-29,Cardiology,Completed
+A00358,P0257,D001,2026-04-12,Orthopedics,Scheduled
+A00359,P0670,D002,2026-05-01,General Medicine,Completed
+A00360,P0970,D016,2026-10-04,Orthopedics,Completed
+A00361,P0008,D019,2025-05-12,Orthopedics,Completed
+A00362,P0785,D029,2026-06-03,Dermatology,Completed
+A00363,P0497,D023,2026-07-06,Orthopedics,Completed
+A00364,P0968,D008,2025-04-01,Neurology,Completed
+A00365,P0579,D025,2026-09-22,Orthopedics,Scheduled
+A00366,P0839,D015,2026-05-15,Cardiology,Completed
+A00367,P0167,D025,2025-09-05,Neurology,Completed
+A00368,P0143,D006,2025-12-12,Dermatology,Completed
+A00369,P0927,D001,2025-12-16,Neurology,Completed
+A00370,P0527,D002,2026-10-19,Cardiology,Cancelled
+A00371,P0559,D030,2026-11-24,Cardiology,Scheduled
+A00372,P0170,D003,2026-07-31,General Medicine,Completed
+A00373,P0227,D029,2026-04-11,Neurology,Scheduled
+A00374,P0819,D022,2025-03-16,Cardiology,Cancelled
+A00375,P0304,D005,2026-10-16,Dermatology,Completed
+A00376,P0585,D026,2025-04-06,Orthopedics,Completed
+A00377,P0317,D005,2025-04-30,Orthopedics,Completed
+A00378,P0264,D005,2025-02-19,General Medicine,Scheduled
+A00379,P0167,D018,2026-11-08,Neurology,Completed
+A00380,P0930,D009,2025-12-19,Orthopedics,Completed
+A00381,P0941,D009,2025-06-18,Dermatology,Cancelled
+A00382,P0116,D006,2025-02-27,Dermatology,Scheduled
+A00383,P0354,D019,2025-10-22,Neurology,Completed
+A00384,P0564,D001,2026-06-01,Dermatology,Cancelled
+A00385,P0384,D008,2026-12-12,Dermatology,Completed
+A00386,P0722,D017,2026-01-30,Cardiology,Scheduled
+A00387,P0261,D015,2026-03-10,Cardiology,Completed
+A00388,P0059,D021,2026-08-20,Dermatology,Completed
+A00389,P0337,D007,2026-10-06,Cardiology,Scheduled
+A00390,P0598,D020,2025-07-19,General Medicine,Completed
+A00391,P0181,D023,2026-12-10,Cardiology,Completed
+A00392,P0816,D012,2026-01-06,General Medicine,Completed
+A00393,P0013,D008,2026-10-27,Dermatology,Completed
+A00394,P0068,D017,2025-03-25,Orthopedics,Completed
+A00395,P0509,D018,2025-03-11,Neurology,Completed
+A00396,P0513,D003,2026-09-24,Neurology,Cancelled
+A00397,P0295,D017,2026-04-26,Dermatology,Cancelled
+A00398,P0259,D005,2025-05-05,Dermatology,Completed
+A00399,P0070,D018,2026-10-01,Neurology,Completed
+A00400,P0663,D028,2025-03-15,Orthopedics,Cancelled
+A00401,P0380,D017,2026-05-03,General Medicine,Completed
+A00402,P0119,D023,2025-05-27,Neurology,Completed
+A00403,P0400,D010,2025-02-20,Dermatology,Completed
+A00404,P0938,D028,2026-07-30,Cardiology,Completed
+A00405,P0262,D025,2026-08-29,General Medicine,Completed
+A00406,P0895,D028,2025-03-17,Cardiology,Cancelled
+A00407,P0259,D023,2025-03-08,Neurology,Scheduled
+A00408,P0186,D020,2026-03-15,Orthopedics,Completed
+A00409,P0261,D016,2025-01-21,Neurology,Completed
+A00410,P0324,D028,2026-06-17,Cardiology,Completed
+A00411,P0121,D026,2026-10-16,Dermatology,Completed
+A00412,P0588,D013,2026-06-21,Cardiology,Cancelled
+A00413,P0334,D003,2025-06-14,General Medicine,Completed
+A00414,P0719,D001,2025-05-16,Cardiology,Scheduled
+A00415,P0491,D008,2026-05-01,Neurology,Completed
+A00416,P0443,D002,2025-02-13,General Medicine,Completed
+A00417,P0471,D007,2026-01-19,Cardiology,Completed
+A00418,P0157,D004,2025-11-17,Cardiology,Completed
+A00419,P0713,D030,2026-06-16,Dermatology,Scheduled
+A00420,P0105,D003,2025-05-25,Cardiology,Completed
+A00421,P0722,D019,2026-06-29,General Medicine,Completed
+A00422,P1000,D011,2026-05-15,Orthopedics,Completed
+A00423,P0764,D006,2025-06-20,General Medicine,Completed
+A00424,P0456,D022,2025-09-12,Neurology,Cancelled
+A00425,P0315,D030,2025-02-17,Cardiology,Completed
+A00426,P0873,D024,2025-11-17,General Medicine,Completed
+A00427,P0258,D030,2025-07-06,Dermatology,Completed
+A00428,P0483,D018,2025-03-23,General Medicine,Completed
+A00429,P0771,D021,2026-02-04,Neurology,Completed
+A00430,P0923,D005,2026-02-10,Orthopedics,Completed
+A00431,P0921,D026,2025-03-03,Orthopedics,Completed
+A00432,P0088,D023,2025-05-13,Orthopedics,Completed
+A00433,P0899,D008,2025-02-28,Neurology,Completed
+A00434,P0115,D011,2026-04-30,Neurology,Scheduled
+A00435,P0585,D019,2025-08-30,Dermatology,Completed
+A00436,P0930,D001,2025-02-20,Cardiology,Completed
+A00437,P0655,D025,2025-05-17,Neurology,Completed
+A00438,P0948,D009,2026-11-28,Neurology,Completed
+A00439,P0345,D003,2025-07-02,Cardiology,Scheduled
+A00440,P0315,D010,2026-05-04,Cardiology,Completed
+A00441,P0327,D026,2025-12-01,Orthopedics,Completed
+A00442,P0356,D009,2025-05-10,Cardiology,Scheduled
+A00443,P0683,D017,2025-08-08,Neurology,Cancelled
+A00444,P0453,D025,2025-01-11,Orthopedics,Cancelled
+A00445,P0738,D002,2026-06-18,General Medicine,Completed
+A00446,P0417,D023,2025-08-27,Cardiology,Completed
+A00447,P0308,D009,2025-12-23,Orthopedics,Completed
+A00448,P0191,D021,2025-04-20,Cardiology,Completed
+A00449,P0552,D006,2026-08-12,Orthopedics,Completed
+A00450,P0899,D005,2025-06-05,Orthopedics,Cancelled
+A00451,P0859,D024,2026-02-09,Dermatology,Completed
+A00452,P0254,D025,2026-09-16,Orthopedics,Completed
+A00453,P0478,D030,2026-05-25,General Medicine,Completed
+A00454,P0706,D021,2026-03-07,Cardiology,Completed
+A00455,P0613,D014,2026-09-27,Cardiology,Completed
+A00456,P0068,D006,2025-05-06,Cardiology,Cancelled
+A00457,P0592,D009,2026-11-19,Neurology,Completed
+A00458,P0039,D020,2026-02-02,Cardiology,Cancelled
+A00459,P0117,D011,2025-10-20,Cardiology,Completed
+A00460,P0654,D015,2025-07-02,Neurology,Cancelled
+A00461,P0103,D006,2026-06-16,General Medicine,Completed
+A00462,P0340,D014,2026-11-29,General Medicine,Cancelled
+A00463,P0589,D008,2026-05-08,Cardiology,Cancelled
+A00464,P0656,D004,2025-01-24,General Medicine,Completed
+A00465,P0446,D004,2025-12-01,Neurology,Completed
+A00466,P0095,D016,2026-06-07,Orthopedics,Scheduled
+A00467,P0800,D011,2025-10-11,Neurology,Completed
+A00468,P0950,D003,2026-07-06,Orthopedics,Cancelled
+A00469,P0889,D016,2026-05-21,Dermatology,Scheduled
+A00470,P0749,D005,2025-02-17,Dermatology,Scheduled
+A00471,P0403,D001,2026-02-03,Orthopedics,Completed
+A00472,P0877,D004,2025-05-03,Dermatology,Completed
+A00473,P0489,D014,2025-12-14,Dermatology,Scheduled
+A00474,P0137,D029,2025-10-02,Cardiology,Completed
+A00475,P0851,D008,2026-07-31,Neurology,Completed
+A00476,P0321,D009,2026-09-12,Cardiology,Completed
+A00477,P0939,D008,2025-11-26,Dermatology,Cancelled
+A00478,P0369,D011,2026-01-19,Orthopedics,Completed
+A00479,P0870,D022,2026-03-24,Dermatology,Completed
+A00480,P0538,D010,2026-04-13,Orthopedics,Completed
+A00481,P0468,D020,2026-03-30,Neurology,Cancelled
+A00482,P0297,D027,2026-07-14,Cardiology,Completed
+A00483,P0836,D029,2026-12-03,General Medicine,Scheduled
+A00484,P0061,D017,2026-08-15,Neurology,Cancelled
+A00485,P0469,D022,2025-04-07,Cardiology,Scheduled
+A00486,P0369,D028,2025-12-07,Neurology,Scheduled
+A00487,P0544,D024,2025-11-26,General Medicine,Completed
+A00488,P0255,D009,2025-12-30,Neurology,Completed
+A00489,P0665,D004,2026-01-13,General Medicine,Completed
+A00490,P0386,D004,2026-05-28,Orthopedics,Scheduled
+A00491,P0189,D027,2025-10-28,General Medicine,Completed
+A00492,P0197,D017,2025-07-08,Dermatology,Completed
+A00493,P0697,D009,2025-11-23,Cardiology,Cancelled
+A00494,P0262,D011,2026-09-03,Orthopedics,Completed
+A00495,P0308,D009,2025-08-11,Orthopedics,Cancelled
+A00496,P0627,D025,2025-01-15,Neurology,Completed
+A00497,P0330,D019,2026-11-29,Orthopedics,Completed
+A00498,P0389,D027,2025-05-20,Cardiology,Completed
+A00499,P0245,D010,2026-03-07,Dermatology,Completed
+A00500,P0346,D015,2026-07-26,General Medicine,Completed
+A00501,P0693,D004,2025-07-15,Cardiology,Scheduled
+A00502,P0534,D030,2025-08-31,Orthopedics,Completed
+A00503,P0998,D016,2025-07-20,Dermatology,Completed
+A00504,P0772,D017,2025-04-17,Cardiology,Scheduled
+A00505,P0017,D013,2025-04-20,Neurology,Cancelled
+A00506,P0379,D009,2025-05-14,Neurology,Completed
+A00507,P0290,D029,2025-11-24,Cardiology,Scheduled
+A00508,P0588,D015,2026-01-14,General Medicine,Completed
+A00509,P0266,D021,2025-01-12,Orthopedics,Completed
+A00510,P0967,D002,2026-08-28,Dermatology,Completed
+A00511,P0300,D009,2026-04-28,Orthopedics,Cancelled
+A00512,P0522,D025,2025-02-20,General Medicine,Completed
+A00513,P0123,D003,2026-08-25,General Medicine,Completed
+A00514,P0910,D004,2025-01-22,Dermatology,Cancelled
+A00515,P0912,D025,2026-02-05,Neurology,Completed
+A00516,P0794,D010,2025-11-29,Orthopedics,Completed
+A00517,P0352,D009,2025-12-25,General Medicine,Cancelled
+A00518,P0059,D017,2026-11-14,Orthopedics,Completed
+A00519,P0711,D006,2026-10-24,Orthopedics,Completed
+A00520,P0430,D002,2025-07-19,Cardiology,Completed
+A00521,P0991,D001,2026-02-18,General Medicine,Scheduled
+A00522,P0699,D003,2026-11-16,Dermatology,Completed
+A00523,P0539,D005,2026-06-05,Neurology,Completed
+A00524,P0987,D021,2026-09-26,Orthopedics,Completed
+A00525,P0801,D009,2025-11-07,Orthopedics,Completed
+A00526,P0459,D003,2025-07-22,Cardiology,Scheduled
+A00527,P0019,D001,2025-12-31,General Medicine,Completed
+A00528,P0093,D015,2026-08-07,General Medicine,Completed
+A00529,P0444,D026,2026-10-26,General Medicine,Completed
+A00530,P0563,D011,2026-05-05,Neurology,Completed
+A00531,P0031,D002,2026-05-20,Neurology,Completed
+A00532,P0127,D007,2026-01-01,Cardiology,Scheduled
+A00533,P0705,D015,2025-08-17,Dermatology,Cancelled
+A00534,P0752,D006,2025-10-29,Neurology,Completed
+A00535,P0030,D030,2025-12-22,General Medicine,Completed
+A00536,P0508,D023,2026-08-06,General Medicine,Completed
+A00537,P0081,D011,2026-02-01,Cardiology,Completed
+A00538,P0724,D029,2026-07-21,General Medicine,Completed
+A00539,P0835,D010,2025-01-20,Cardiology,Completed
+A00540,P0870,D005,2026-06-25,Orthopedics,Cancelled
+A00541,P0599,D029,2025-12-29,Orthopedics,Scheduled
+A00542,P0629,D029,2026-12-14,General Medicine,Completed
+A00543,P0927,D010,2025-12-03,Dermatology,Scheduled
+A00544,P0613,D018,2025-12-08,General Medicine,Completed
+A00545,P0447,D006,2025-04-02,Orthopedics,Completed
+A00546,P0755,D020,2026-07-31,General Medicine,Cancelled
+A00547,P0591,D021,2026-05-16,General Medicine,Completed
+A00548,P0843,D022,2026-09-08,General Medicine,Completed
+A00549,P0525,D018,2025-03-08,Orthopedics,Cancelled
+A00550,P0870,D022,2025-06-01,Neurology,Completed
+A00551,P0045,D017,2026-09-19,General Medicine,Scheduled
+A00552,P0037,D025,2025-01-31,Dermatology,Completed
+A00553,P0100,D006,2025-12-29,General Medicine,Cancelled
+A00554,P0557,D015,2025-10-16,Orthopedics,Completed
+A00555,P0709,D013,2026-11-02,General Medicine,Completed
+A00556,P0217,D017,2026-09-04,Dermatology,Completed
+A00557,P0156,D005,2026-10-03,Dermatology,Scheduled
+A00558,P0861,D010,2025-07-26,Cardiology,Completed
+A00559,P0751,D029,2026-02-24,Orthopedics,Scheduled
+A00560,P0649,D004,2026-05-15,Dermatology,Completed
+A00561,P0489,D020,2026-11-22,Dermatology,Completed
+A00562,P0421,D020,2025-01-06,General Medicine,Completed
+A00563,P0021,D015,2026-11-29,Neurology,Completed
+A00564,P0189,D002,2025-09-11,Neurology,Scheduled
+A00565,P0897,D002,2025-04-02,General Medicine,Completed
+A00566,P0340,D009,2026-03-16,General Medicine,Completed
+A00567,P0705,D004,2026-07-13,Cardiology,Completed
+A00568,P0704,D003,2025-04-03,Neurology,Completed
+A00569,P0310,D005,2025-01-30,General Medicine,Completed
+A00570,P0205,D006,2026-10-03,Cardiology,Scheduled
+A00571,P0692,D026,2026-10-29,Dermatology,Completed
+A00572,P0094,D020,2025-04-22,Cardiology,Completed
+A00573,P0495,D001,2026-10-08,Cardiology,Completed
+A00574,P0889,D019,2026-10-12,Dermatology,Completed
+A00575,P0712,D005,2026-12-14,Dermatology,Completed
+A00576,P0765,D013,2025-06-04,Orthopedics,Completed
+A00577,P0084,D002,2026-02-18,General Medicine,Completed
+A00578,P0200,D003,2026-12-11,Neurology,Cancelled
+A00579,P0276,D004,2026-10-07,Orthopedics,Scheduled
+A00580,P0293,D014,2026-03-08,Dermatology,Scheduled
+A00581,P0195,D014,2025-05-21,Dermatology,Cancelled
+A00582,P0973,D011,2025-03-02,Neurology,Completed
+A00583,P0165,D019,2025-07-05,Dermatology,Cancelled
+A00584,P0709,D022,2025-02-16,Orthopedics,Completed
+A00585,P0587,D022,2025-05-20,Orthopedics,Completed
+A00586,P0611,D018,2025-02-23,General Medicine,Completed
+A00587,P0215,D017,2026-06-29,Neurology,Completed
+A00588,P0308,D015,2026-02-26,Dermatology,Scheduled
+A00589,P0607,D008,2026-01-05,General Medicine,Scheduled
+A00590,P0300,D015,2026-08-02,Dermatology,Completed
+A00591,P0695,D001,2025-10-21,General Medicine,Completed
+A00592,P0040,D029,2025-10-15,Orthopedics,Completed
+A00593,P0073,D012,2025-05-28,Neurology,Completed
+A00594,P0729,D023,2025-11-14,General Medicine,Cancelled
+A00595,P0617,D029,2025-05-05,Dermatology,Scheduled
+A00596,P0044,D015,2026-02-25,Neurology,Completed
+A00597,P0900,D026,2026-12-14,Neurology,Completed
+A00598,P0005,D015,2026-01-16,Neurology,Completed
+A00599,P0956,D004,2025-08-02,General Medicine,Completed
+A00600,P0730,D001,2026-05-07,Cardiology,Completed
+A00601,P0989,D005,2026-08-09,Dermatology,Completed
+A00602,P0949,D029,2025-12-03,Orthopedics,Completed
+A00603,P0314,D015,2025-06-28,Cardiology,Completed
+A00604,P0757,D010,2026-05-25,Dermatology,Completed
+A00605,P0211,D014,2025-05-14,Dermatology,Cancelled
+A00606,P0472,D008,2026-12-14,Dermatology,Completed
+A00607,P0241,D027,2025-08-15,Orthopedics,Scheduled
+A00608,P0487,D030,2025-09-08,Neurology,Completed
+A00609,P0873,D003,2026-06-04,Cardiology,Completed
+A00610,P0437,D022,2025-01-09,Cardiology,Completed
+A00611,P0093,D011,2025-05-25,Neurology,Cancelled
+A00612,P0325,D002,2025-03-31,Dermatology,Completed
+A00613,P0787,D028,2025-10-07,Cardiology,Completed
+A00614,P0522,D002,2026-01-31,General Medicine,Completed
+A00615,P0561,D007,2025-05-09,Orthopedics,Scheduled
+A00616,P0432,D001,2025-09-03,Neurology,Completed
+A00617,P0293,D015,2026-07-06,General Medicine,Completed
+A00618,P0599,D018,2026-11-03,Cardiology,Scheduled
+A00619,P0634,D010,2025-01-11,General Medicine,Completed
+A00620,P0899,D003,2026-03-24,Neurology,Completed
+A00621,P0618,D004,2025-01-19,Neurology,Cancelled
+A00622,P0996,D029,2026-01-07,Orthopedics,Completed
+A00623,P0827,D025,2026-09-20,General Medicine,Completed
+A00624,P0079,D029,2026-07-24,Neurology,Completed
+A00625,P0393,D016,2025-06-16,General Medicine,Completed
+A00626,P0385,D017,2025-07-04,Neurology,Scheduled
+A00627,P0004,D024,2026-07-14,Neurology,Completed
+A00628,P0181,D019,2026-08-09,Dermatology,Completed
+A00629,P0763,D014,2025-07-20,Dermatology,Completed
+A00630,P0353,D009,2025-01-03,Neurology,Completed
+A00631,P0148,D015,2025-11-14,Cardiology,Completed
+A00632,P0288,D002,2026-03-19,Neurology,Completed
+A00633,P0275,D006,2025-11-13,Orthopedics,Scheduled
+A00634,P0175,D023,2026-10-30,Cardiology,Completed
+A00635,P0102,D027,2026-08-04,Cardiology,Cancelled
+A00636,P0765,D004,2026-07-17,General Medicine,Completed
+A00637,P0825,D003,2025-01-15,Cardiology,Completed
+A00638,P0497,D003,2026-09-02,Orthopedics,Cancelled
+A00639,P0616,D024,2026-06-24,Dermatology,Cancelled
+A00640,P0920,D010,2025-10-11,Neurology,Completed
+A00641,P0843,D010,2026-02-25,Orthopedics,Completed
+A00642,P0033,D001,2026-08-12,Cardiology,Cancelled
+A00643,P0953,D030,2026-10-10,Dermatology,Completed
+A00644,P0067,D014,2026-01-29,Dermatology,Completed
+A00645,P0027,D024,2025-01-30,General Medicine,Completed
+A00646,P0404,D022,2026-03-18,General Medicine,Completed
+A00647,P0746,D005,2026-05-01,Neurology,Completed
+A00648,P0081,D025,2025-02-12,Cardiology,Completed
+A00649,P0293,D017,2026-08-07,Neurology,Scheduled
+A00650,P0263,D019,2025-05-24,Cardiology,Completed
+A00651,P0398,D007,2026-09-28,Orthopedics,Completed
+A00652,P0987,D026,2026-01-29,Cardiology,Scheduled
+A00653,P0332,D028,2025-08-18,General Medicine,Completed
+A00654,P0209,D013,2025-02-11,Dermatology,Completed
+A00655,P0123,D003,2025-01-13,Neurology,Completed
+A00656,P0199,D026,2026-06-14,General Medicine,Completed
+A00657,P0134,D027,2025-09-27,Dermatology,Completed
+A00658,P0574,D016,2026-08-23,Orthopedics,Scheduled
+A00659,P0421,D018,2025-06-14,Cardiology,Cancelled
+A00660,P0498,D007,2026-10-20,Neurology,Completed
+A00661,P0833,D003,2026-11-04,Orthopedics,Completed
+A00662,P0581,D029,2025-03-14,Dermatology,Scheduled
+A00663,P0156,D015,2026-04-07,Neurology,Completed
+A00664,P0377,D009,2026-11-02,Dermatology,Cancelled
+A00665,P0313,D021,2025-08-19,Neurology,Completed
+A00666,P0827,D001,2025-02-18,Neurology,Cancelled
+A00667,P0308,D003,2026-09-18,Orthopedics,Cancelled
+A00668,P0139,D008,2025-12-05,Cardiology,Completed
+A00669,P0737,D014,2025-01-20,Orthopedics,Completed
+A00670,P0429,D012,2026-08-23,Neurology,Cancelled
+A00671,P0096,D006,2026-04-30,Neurology,Completed
+A00672,P0690,D011,2025-02-20,Dermatology,Completed
+A00673,P0211,D011,2025-07-04,Neurology,Completed
+A00674,P0869,D016,2025-01-14,Dermatology,Completed
+A00675,P0833,D017,2026-11-13,Dermatology,Completed
+A00676,P0370,D027,2025-01-18,Dermatology,Completed
+A00677,P0556,D025,2026-07-23,Neurology,Completed
+A00678,P0568,D009,2026-01-01,General Medicine,Scheduled
+A00679,P0654,D028,2026-02-21,Neurology,Completed
+A00680,P0070,D016,2026-08-03,Neurology,Completed
+A00681,P0325,D006,2026-10-02,General Medicine,Completed
+A00682,P0171,D011,2025-04-01,Neurology,Scheduled
+A00683,P0698,D023,2025-01-13,Dermatology,Completed
+A00684,P0070,D025,2025-03-30,Cardiology,Cancelled
+A00685,P0517,D012,2026-05-03,Dermatology,Completed
+A00686,P0728,D005,2026-02-10,General Medicine,Completed
+A00687,P0949,D006,2025-03-01,Dermatology,Scheduled
+A00688,P0289,D004,2025-06-17,Orthopedics,Scheduled
+A00689,P0008,D021,2026-01-19,General Medicine,Completed
+A00690,P0724,D016,2026-06-06,Neurology,Completed
+A00691,P0002,D014,2025-09-03,Neurology,Completed
+A00692,P0067,D021,2026-11-10,Cardiology,Completed
+A00693,P0991,D025,2026-12-10,Dermatology,Scheduled
+A00694,P0863,D024,2026-07-01,Dermatology,Cancelled
+A00695,P0708,D005,2025-11-21,Dermatology,Completed
+A00696,P0836,D018,2026-09-19,Dermatology,Completed
+A00697,P0076,D027,2026-06-04,Cardiology,Completed
+A00698,P0089,D024,2026-01-06,Dermatology,Completed
+A00699,P0301,D010,2025-11-13,Dermatology,Cancelled
+A00700,P0024,D012,2026-08-18,Neurology,Completed
+A00701,P0889,D027,2026-02-02,Orthopedics,Completed
+A00702,P0057,D001,2025-05-11,General Medicine,Completed
+A00703,P0545,D016,2026-12-15,Orthopedics,Scheduled
+A00704,P0854,D004,2025-02-18,Dermatology,Completed
+A00705,P0735,D027,2026-05-12,Orthopedics,Completed
+A00706,P0235,D002,2026-04-14,Dermatology,Completed
+A00707,P0471,D001,2026-02-23,Dermatology,Completed
+A00708,P0549,D010,2025-02-07,Dermatology,Completed
+A00709,P0768,D007,2025-12-18,Dermatology,Completed
+A00710,P0427,D015,2026-09-30,General Medicine,Completed
+A00711,P0286,D009,2025-06-21,Neurology,Completed
+A00712,P0796,D011,2026-05-09,General Medicine,Scheduled
+A00713,P0887,D017,2026-09-06,Dermatology,Completed
+A00714,P0489,D017,2026-11-11,Orthopedics,Completed
+A00715,P0029,D029,2026-01-04,Neurology,Completed
+A00716,P0501,D015,2025-08-13,Orthopedics,Cancelled
+A00717,P0890,D017,2026-05-15,Dermatology,Cancelled
+A00718,P0990,D021,2025-12-14,Neurology,Cancelled
+A00719,P0402,D006,2026-03-24,Neurology,Completed
+A00720,P0151,D021,2026-06-14,General Medicine,Completed
+A00721,P0573,D026,2026-05-23,Orthopedics,Completed
+A00722,P0831,D010,2025-06-23,Dermatology,Completed
+A00723,P0946,D006,2026-06-24,Cardiology,Completed
+A00724,P0052,D011,2026-01-22,Cardiology,Completed
+A00725,P0291,D009,2026-10-27,General Medicine,Completed
+A00726,P0478,D018,2026-04-16,Cardiology,Completed
+A00727,P0099,D026,2026-09-29,Dermatology,Completed
+A00728,P0887,D018,2026-11-30,General Medicine,Completed
+A00729,P0113,D004,2026-12-12,Orthopedics,Cancelled
+A00730,P0666,D010,2026-06-16,General Medicine,Completed
+A00731,P0919,D021,2026-03-03,Orthopedics,Cancelled
+A00732,P0686,D010,2025-03-26,General Medicine,Completed
+A00733,P0764,D018,2025-10-03,Neurology,Scheduled
+A00734,P0264,D021,2025-12-06,Orthopedics,Cancelled
+A00735,P0828,D010,2026-07-12,Neurology,Completed
+A00736,P0419,D020,2026-02-25,Dermatology,Scheduled
+A00737,P0062,D012,2025-11-10,Cardiology,Completed
+A00738,P0367,D005,2025-04-15,General Medicine,Completed
+A00739,P0350,D012,2026-05-27,Cardiology,Cancelled
+A00740,P0522,D014,2025-11-05,Neurology,Completed
+A00741,P0265,D001,2025-01-26,Orthopedics,Completed
+A00742,P0463,D027,2025-07-22,Cardiology,Completed
+A00743,P0428,D016,2026-09-20,Orthopedics,Completed
+A00744,P0327,D002,2025-03-26,General Medicine,Completed
+A00745,P0697,D027,2025-10-17,General Medicine,Completed
+A00746,P0306,D026,2026-01-01,Cardiology,Completed
+A00747,P0766,D001,2025-03-01,Orthopedics,Completed
+A00748,P0251,D005,2025-04-29,Orthopedics,Completed
+A00749,P0865,D011,2026-11-03,Cardiology,Completed
+A00750,P0366,D016,2026-02-26,Dermatology,Completed
+A00751,P0041,D022,2025-05-31,Orthopedics,Completed
+A00752,P0150,D013,2025-05-02,Dermatology,Completed
+A00753,P0807,D019,2025-10-31,Neurology,Cancelled
+A00754,P0873,D001,2026-06-01,Neurology,Scheduled
+A00755,P0212,D020,2026-06-06,Dermatology,Completed
+A00756,P0603,D028,2025-05-20,Dermatology,Completed
+A00757,P0575,D016,2026-06-03,Cardiology,Cancelled
+A00758,P0134,D014,2026-10-02,Neurology,Scheduled
+A00759,P0452,D009,2025-06-11,Orthopedics,Completed
+A00760,P0694,D029,2025-01-19,General Medicine,Completed
+A00761,P0968,D001,2026-11-16,Neurology,Completed
+A00762,P0848,D009,2026-01-08,Neurology,Completed
+A00763,P0098,D005,2026-07-09,General Medicine,Scheduled
+A00764,P0238,D026,2025-08-17,Dermatology,Completed
+A00765,P0437,D015,2025-08-02,General Medicine,Completed
+A00766,P0151,D028,2025-06-10,Dermatology,Completed
+A00767,P0571,D020,2025-06-04,General Medicine,Cancelled
+A00768,P0009,D017,2025-12-03,Cardiology,Completed
+A00769,P0114,D016,2025-03-17,Neurology,Cancelled
+A00770,P0048,D007,2026-08-25,Neurology,Completed
+A00771,P0296,D017,2026-01-01,Cardiology,Completed
+A00772,P0763,D021,2026-10-16,Dermatology,Completed
+A00773,P0178,D029,2025-12-25,Dermatology,Completed
+A00774,P0988,D017,2025-08-05,Cardiology,Scheduled
+A00775,P0270,D029,2026-01-03,Cardiology,Completed
+A00776,P0045,D029,2025-04-21,Cardiology,Completed
+A00777,P0336,D016,2026-08-12,Orthopedics,Completed
+A00778,P0749,D014,2026-05-30,Orthopedics,Completed
+A00779,P0107,D005,2025-04-16,Neurology,Completed
+A00780,P0072,D009,2026-02-20,General Medicine,Cancelled
+A00781,P0850,D027,2026-01-20,Neurology,Completed
+A00782,P0593,D005,2025-05-24,Orthopedics,Completed
+A00783,P0344,D012,2025-03-29,Orthopedics,Completed
+A00784,P0757,D021,2026-06-27,Neurology,Completed
+A00785,P0845,D008,2025-07-08,General Medicine,Completed
+A00786,P0360,D030,2026-01-06,General Medicine,Completed
+A00787,P0562,D020,2025-06-26,Cardiology,Completed
+A00788,P0011,D001,2026-04-12,Orthopedics,Cancelled
+A00789,P0307,D008,2025-02-04,Cardiology,Cancelled
+A00790,P0596,D023,2025-09-14,Orthopedics,Cancelled
+A00791,P0198,D026,2026-01-26,Dermatology,Completed
+A00792,P0992,D028,2025-11-10,Orthopedics,Completed
+A00793,P0972,D026,2026-03-14,Neurology,Cancelled
+A00794,P0258,D003,2025-05-09,Neurology,Completed
+A00795,P0397,D022,2025-11-12,Neurology,Completed
+A00796,P0190,D004,2026-06-25,Neurology,Completed
+A00797,P0504,D003,2025-08-27,Neurology,Cancelled
+A00798,P0124,D021,2025-04-23,Dermatology,Completed
+A00799,P0391,D015,2026-08-29,Cardiology,Completed
+A00800,P0556,D020,2026-07-10,Cardiology,Completed
+A00801,P0612,D026,2026-05-01,Orthopedics,Completed
+A00802,P0597,D003,2026-07-24,Dermatology,Completed
+A00803,P0222,D016,2026-07-11,Neurology,Completed
+A00804,P0793,D026,2026-06-18,Neurology,Completed
+A00805,P0692,D014,2025-12-30,Dermatology,Scheduled
+A00806,P0754,D016,2025-01-14,Neurology,Cancelled
+A00807,P0468,D015,2026-03-03,Dermatology,Completed
+A00808,P0893,D028,2025-07-15,Cardiology,Scheduled
+A00809,P0390,D002,2026-07-07,Cardiology,Completed
+A00810,P0806,D027,2025-12-01,Orthopedics,Cancelled
+A00811,P0204,D025,2026-10-09,Neurology,Completed
+A00812,P0248,D025,2026-03-02,Dermatology,Completed
+A00813,P0527,D013,2026-01-29,Orthopedics,Completed
+A00814,P0556,D016,2026-10-19,Neurology,Completed
+A00815,P0747,D012,2025-12-06,Cardiology,Completed
+A00816,P0298,D008,2025-09-26,Cardiology,Completed
+A00817,P0873,D027,2025-09-23,Dermatology,Completed
+A00818,P0330,D016,2026-09-17,Neurology,Completed
+A00819,P0535,D022,2026-06-24,Orthopedics,Completed
+A00820,P0932,D004,2025-04-27,General Medicine,Scheduled
+A00821,P0540,D024,2025-12-18,General Medicine,Completed
+A00822,P0682,D020,2025-09-23,Neurology,Scheduled
+A00823,P0909,D030,2026-04-07,Cardiology,Completed
+A00824,P0975,D005,2025-02-07,Dermatology,Completed
+A00825,P0500,D017,2026-05-25,Dermatology,Completed
+A00826,P0417,D016,2026-06-15,Neurology,Completed
+A00827,P0197,D017,2025-06-11,Orthopedics,Completed
+A00828,P0538,D002,2025-04-18,Cardiology,Scheduled
+A00829,P0919,D015,2026-03-25,Dermatology,Completed
+A00830,P0488,D009,2025-07-03,Dermatology,Cancelled
+A00831,P0349,D019,2026-11-04,Neurology,Completed
+A00832,P0108,D007,2026-07-08,Orthopedics,Completed
+A00833,P0390,D014,2026-11-13,Neurology,Completed
+A00834,P0237,D019,2026-01-17,Cardiology,Scheduled
+A00835,P0977,D002,2026-11-02,Cardiology,Completed
+A00836,P0528,D024,2025-01-10,General Medicine,Completed
+A00837,P0137,D022,2025-07-27,Orthopedics,Completed
+A00838,P0068,D002,2025-01-02,Cardiology,Completed
+A00839,P0851,D002,2026-04-29,Cardiology,Scheduled
+A00840,P0932,D026,2025-12-31,Neurology,Scheduled
+A00841,P0764,D009,2025-07-25,General Medicine,Cancelled
+A00842,P0124,D026,2025-08-06,Neurology,Scheduled
+A00843,P0099,D015,2026-04-05,General Medicine,Cancelled
+A00844,P0198,D011,2025-05-09,Orthopedics,Completed
+A00845,P0752,D009,2026-01-03,Dermatology,Completed
+A00846,P0766,D020,2026-03-15,Dermatology,Completed
+A00847,P0838,D004,2025-06-21,Cardiology,Completed
+A00848,P0097,D013,2025-06-13,Cardiology,Completed
+A00849,P0154,D011,2025-09-10,General Medicine,Completed
+A00850,P0901,D005,2026-02-27,General Medicine,Scheduled
+A00851,P0929,D011,2025-07-01,Cardiology,Scheduled
+A00852,P0726,D016,2025-09-28,Dermatology,Completed
+A00853,P0107,D021,2026-01-24,General Medicine,Cancelled
+A00854,P0069,D003,2025-05-14,General Medicine,Completed
+A00855,P0056,D027,2026-02-11,Neurology,Completed
+A00856,P0692,D027,2025-04-09,General Medicine,Completed
+A00857,P0846,D021,2025-04-12,Dermatology,Completed
+A00858,P0632,D028,2025-06-19,General Medicine,Completed
+A00859,P0263,D013,2025-07-24,Cardiology,Completed
+A00860,P0758,D025,2025-01-22,Dermatology,Completed
+A00861,P0060,D022,2026-11-18,Cardiology,Completed
+A00862,P0829,D017,2025-08-09,Neurology,Scheduled
+A00863,P0892,D006,2026-07-29,Cardiology,Completed
+A00864,P0719,D017,2026-10-06,Orthopedics,Completed
+A00865,P0880,D028,2026-07-26,General Medicine,Completed
+A00866,P0587,D030,2026-08-17,Dermatology,Completed
+A00867,P0469,D014,2025-03-13,Neurology,Completed
+A00868,P0323,D008,2025-09-23,Orthopedics,Completed
+A00869,P0922,D023,2026-06-17,Neurology,Completed
+A00870,P0698,D003,2026-02-16,Dermatology,Completed
+A00871,P0191,D005,2025-01-05,Neurology,Completed
+A00872,P0957,D017,2026-02-10,Cardiology,Completed
+A00873,P0060,D030,2026-07-29,Orthopedics,Completed
+A00874,P0588,D010,2026-08-15,General Medicine,Completed
+A00875,P0191,D014,2025-10-02,Orthopedics,Completed
+A00876,P0665,D010,2025-06-18,Neurology,Completed
+A00877,P0413,D014,2025-08-10,Cardiology,Completed
+A00878,P0438,D001,2025-07-31,General Medicine,Completed
+A00879,P0672,D018,2025-09-05,Dermatology,Completed
+A00880,P0757,D018,2025-08-04,Cardiology,Completed
+A00881,P0381,D010,2025-11-23,Cardiology,Completed
+A00882,P0998,D008,2025-01-30,Cardiology,Completed
+A00883,P0499,D023,2025-07-16,Neurology,Completed
+A00884,P0161,D006,2025-08-13,General Medicine,Cancelled
+A00885,P0007,D002,2025-04-20,Cardiology,Scheduled
+A00886,P0203,D002,2026-09-19,General Medicine,Scheduled
+A00887,P0692,D027,2026-04-28,Cardiology,Completed
+A00888,P0540,D011,2026-10-14,Dermatology,Completed
+A00889,P0338,D004,2026-02-05,Neurology,Completed
+A00890,P0482,D027,2025-03-20,General Medicine,Completed
+A00891,P0839,D005,2026-10-08,Orthopedics,Completed
+A00892,P0572,D011,2025-11-24,Neurology,Completed
+A00893,P0059,D001,2026-05-04,Neurology,Completed
+A00894,P0050,D021,2025-09-30,General Medicine,Completed
+A00895,P0483,D021,2025-12-19,Orthopedics,Completed
+A00896,P0405,D023,2025-12-16,Neurology,Completed
+A00897,P0851,D008,2025-07-23,Dermatology,Scheduled
+A00898,P0583,D010,2026-02-01,Orthopedics,Completed
+A00899,P0757,D029,2026-06-08,Dermatology,Completed
+A00900,P0586,D025,2025-01-15,Orthopedics,Scheduled
+A00901,P0346,D002,2025-04-04,Cardiology,Completed
+A00902,P0658,D021,2026-08-25,Cardiology,Completed
+A00903,P0622,D025,2026-02-11,Cardiology,Completed
+A00904,P0721,D017,2026-11-27,Orthopedics,Completed
+A00905,P0190,D020,2026-03-08,Orthopedics,Completed
+A00906,P0642,D001,2026-04-12,Dermatology,Cancelled
+A00907,P0286,D001,2026-10-04,General Medicine,Cancelled
+A00908,P0791,D002,2026-04-17,Cardiology,Cancelled
+A00909,P0799,D005,2025-08-24,General Medicine,Scheduled
+A00910,P0625,D030,2026-01-12,General Medicine,Completed
+A00911,P0947,D020,2025-06-18,Dermatology,Cancelled
+A00912,P0538,D024,2025-08-27,Orthopedics,Completed
+A00913,P0026,D009,2026-05-01,Cardiology,Completed
+A00914,P0607,D029,2025-04-17,Cardiology,Cancelled
+A00915,P0778,D006,2026-04-25,Cardiology,Cancelled
+A00916,P0102,D028,2026-02-22,Dermatology,Scheduled
+A00917,P0105,D001,2025-08-09,Orthopedics,Completed
+A00918,P0274,D001,2025-02-02,Cardiology,Completed
+A00919,P0845,D003,2026-05-19,Cardiology,Completed
+A00920,P0528,D024,2026-08-12,Cardiology,Completed
+A00921,P0977,D008,2026-06-06,Dermatology,Cancelled
+A00922,P0873,D014,2025-10-28,Dermatology,Cancelled
+A00923,P0555,D015,2026-04-12,Dermatology,Completed
+A00924,P0680,D024,2025-10-24,Cardiology,Completed
+A00925,P0332,D011,2025-09-13,Cardiology,Completed
+A00926,P0091,D001,2025-08-22,Cardiology,Completed
+A00927,P0399,D012,2025-05-31,Dermatology,Completed
+A00928,P0593,D009,2026-11-24,Dermatology,Scheduled
+A00929,P0183,D022,2026-04-21,Neurology,Completed
+A00930,P0222,D023,2025-05-05,Cardiology,Scheduled
+A00931,P0015,D003,2026-09-10,Neurology,Completed
+A00932,P0735,D024,2025-04-19,General Medicine,Cancelled
+A00933,P0900,D003,2026-02-28,Cardiology,Completed
+A00934,P0828,D019,2025-04-29,Dermatology,Completed
+A00935,P0380,D012,2025-09-15,Orthopedics,Completed
+A00936,P0594,D010,2026-04-16,Cardiology,Cancelled
+A00937,P0961,D015,2026-12-15,General Medicine,Scheduled
+A00938,P0592,D010,2026-12-10,Orthopedics,Completed
+A00939,P0296,D024,2026-10-02,Dermatology,Completed
+A00940,P0339,D030,2025-06-18,Cardiology,Completed
+A00941,P0728,D025,2025-03-08,Neurology,Cancelled
+A00942,P0447,D014,2026-10-09,Dermatology,Completed
+A00943,P0838,D016,2026-10-22,Dermatology,Completed
+A00944,P0865,D014,2025-07-18,Cardiology,Completed
+A00945,P0036,D024,2025-01-14,Dermatology,Completed
+A00946,P0724,D017,2026-04-08,General Medicine,Cancelled
+A00947,P0370,D015,2025-02-24,Dermatology,Cancelled
+A00948,P0520,D013,2025-01-29,Neurology,Cancelled
+A00949,P0265,D012,2026-11-01,General Medicine,Cancelled
+A00950,P0369,D017,2025-12-20,Dermatology,Scheduled
+A00951,P0331,D021,2025-03-22,Cardiology,Completed
+A00952,P0051,D013,2026-04-13,Cardiology,Scheduled
+A00953,P0783,D025,2025-09-21,General Medicine,Completed
+A00954,P0144,D025,2026-01-18,Neurology,Completed
+A00955,P0376,D013,2026-10-04,Cardiology,Cancelled
+A00956,P0194,D028,2025-06-19,Orthopedics,Completed
+A00957,P0161,D006,2026-04-07,Orthopedics,Completed
+A00958,P0374,D028,2026-08-15,Orthopedics,Completed
+A00959,P0919,D009,2025-10-30,Dermatology,Completed
+A00960,P0945,D017,2026-11-24,General Medicine,Scheduled
+A00961,P0382,D009,2025-11-17,Dermatology,Completed
+A00962,P0506,D014,2025-11-24,Cardiology,Completed
+A00963,P0986,D011,2026-09-24,Cardiology,Completed
+A00964,P0235,D022,2026-03-31,Cardiology,Completed
+A00965,P0945,D003,2026-09-13,Neurology,Completed
+A00966,P0106,D026,2026-07-19,Neurology,Completed
+A00967,P0226,D028,2026-05-24,General Medicine,Completed
+A00968,P0339,D017,2025-06-22,Neurology,Completed
+A00969,P0038,D017,2025-10-12,Cardiology,Completed
+A00970,P0816,D021,2026-09-10,General Medicine,Completed
+A00971,P0856,D006,2026-03-16,Neurology,Cancelled
+A00972,P0384,D023,2025-07-20,General Medicine,Completed
+A00973,P0837,D007,2025-08-22,Dermatology,Completed
+A00974,P0773,D021,2026-07-08,General Medicine,Scheduled
+A00975,P0802,D010,2025-05-08,General Medicine,Completed
+A00976,P0803,D023,2025-03-22,Cardiology,Completed
+A00977,P0574,D024,2026-07-01,Dermatology,Cancelled
+A00978,P0111,D007,2025-07-25,Orthopedics,Completed
+A00979,P0924,D019,2026-07-01,Dermatology,Cancelled
+A00980,P0609,D015,2026-01-17,Dermatology,Cancelled
+A00981,P0902,D009,2026-12-14,Orthopedics,Scheduled
+A00982,P0960,D018,2026-01-10,Neurology,Scheduled
+A00983,P0188,D030,2026-09-12,General Medicine,Completed
+A00984,P0403,D001,2026-08-31,Dermatology,Cancelled
+A00985,P0193,D029,2025-06-01,General Medicine,Completed
+A00986,P0051,D026,2026-12-13,Neurology,Completed
+A00987,P0967,D016,2026-06-17,General Medicine,Completed
+A00988,P0924,D019,2025-03-18,Neurology,Completed
+A00989,P0932,D012,2025-01-05,Orthopedics,Completed
+A00990,P0884,D004,2025-07-13,General Medicine,Completed
+A00991,P0649,D018,2025-01-12,Neurology,Completed
+A00992,P0523,D025,2025-09-13,Neurology,Completed
+A00993,P0992,D007,2026-12-13,General Medicine,Scheduled
+A00994,P0553,D022,2025-12-08,General Medicine,Completed
+A00995,P0643,D023,2025-01-18,Neurology,Cancelled
+A00996,P0212,D023,2025-12-19,Neurology,Cancelled
+A00997,P0747,D011,2025-06-06,Neurology,Cancelled
+A00998,P0820,D012,2026-09-04,Cardiology,Completed
+A00999,P0679,D013,2025-03-06,Orthopedics,Scheduled
+A01000,P0499,D026,2026-07-05,Neurology,Cancelled
+A01001,P0198,D028,2025-11-15,General Medicine,Cancelled
+A01002,P0034,D013,2025-01-14,Cardiology,Scheduled
+A01003,P0628,D030,2026-04-26,Dermatology,Completed
+A01004,P0684,D018,2025-11-21,Orthopedics,Completed
+A01005,P0773,D012,2026-07-05,Dermatology,Scheduled
+A01006,P0951,D001,2026-03-18,Cardiology,Completed
+A01007,P0498,D019,2026-07-17,Orthopedics,Cancelled
+A01008,P0830,D020,2025-11-25,Dermatology,Completed
+A01009,P0717,D030,2025-01-06,Neurology,Completed
+A01010,P0278,D022,2025-04-04,General Medicine,Completed
+A01011,P0846,D001,2025-11-24,Orthopedics,Completed
+A01012,P0054,D018,2025-10-11,Neurology,Scheduled
+A01013,P0599,D023,2026-07-22,Cardiology,Completed
+A01014,P0941,D015,2025-10-21,Cardiology,Cancelled
+A01015,P0659,D013,2026-09-07,Orthopedics,Completed
+A01016,P0938,D025,2025-05-15,Orthopedics,Scheduled
+A01017,P0057,D019,2025-10-02,General Medicine,Completed
+A01018,P0533,D021,2026-06-25,Dermatology,Completed
+A01019,P0781,D014,2025-03-30,Cardiology,Completed
+A01020,P0643,D009,2025-08-18,Orthopedics,Completed
+A01021,P0881,D016,2026-06-21,Orthopedics,Scheduled
+A01022,P0463,D029,2026-02-25,Cardiology,Scheduled
+A01023,P0683,D019,2026-07-10,Dermatology,Completed
+A01024,P0420,D022,2026-01-04,Orthopedics,Completed
+A01025,P0873,D004,2026-09-06,Cardiology,Completed
+A01026,P0120,D030,2026-09-19,Orthopedics,Completed
+A01027,P0255,D008,2026-11-27,Dermatology,Completed
+A01028,P0097,D030,2025-03-29,Neurology,Completed
+A01029,P0703,D014,2026-02-27,Neurology,Completed
+A01030,P0233,D028,2025-03-23,Cardiology,Scheduled
+A01031,P0318,D027,2025-06-13,Neurology,Completed
+A01032,P0837,D023,2025-08-03,General Medicine,Completed
+A01033,P0361,D028,2026-04-07,Dermatology,Completed
+A01034,P0146,D019,2025-11-04,Cardiology,Completed
+A01035,P0021,D026,2026-09-10,Orthopedics,Completed
+A01036,P0227,D006,2025-08-02,Cardiology,Completed
+A01037,P0915,D003,2026-03-17,Orthopedics,Completed
+A01038,P0549,D017,2026-06-29,Cardiology,Cancelled
+A01039,P0995,D025,2026-12-01,Dermatology,Scheduled
+A01040,P0216,D023,2025-06-25,Orthopedics,Scheduled
+A01041,P0352,D016,2026-06-08,Dermatology,Completed
+A01042,P0164,D016,2025-03-02,Orthopedics,Completed
+A01043,P0399,D019,2026-01-24,Neurology,Completed
+A01044,P0564,D027,2025-10-23,Neurology,Completed
+A01045,P0809,D026,2026-11-16,Neurology,Scheduled
+A01046,P0369,D004,2026-07-07,Orthopedics,Scheduled
+A01047,P0772,D018,2026-10-25,Orthopedics,Completed
+A01048,P0627,D012,2026-08-31,Dermatology,Completed
+A01049,P0292,D024,2025-10-21,Cardiology,Completed
+A01050,P0913,D016,2026-06-08,Neurology,Completed
+A01051,P0435,D030,2025-01-22,General Medicine,Scheduled
+A01052,P0151,D013,2026-02-03,General Medicine,Completed
+A01053,P0963,D021,2025-02-03,General Medicine,Completed
+A01054,P0914,D004,2026-06-02,Neurology,Completed
+A01055,P0050,D028,2026-11-22,Cardiology,Completed
+A01056,P0903,D005,2026-05-02,Cardiology,Completed
+A01057,P0948,D012,2026-08-23,Cardiology,Scheduled
+A01058,P0830,D026,2025-06-17,General Medicine,Completed
+A01059,P0255,D030,2026-12-11,General Medicine,Completed
+A01060,P0632,D015,2026-01-29,General Medicine,Completed
+A01061,P0539,D015,2026-04-27,Dermatology,Completed
+A01062,P0621,D002,2026-07-05,Neurology,Completed
+A01063,P0617,D030,2026-04-02,Orthopedics,Completed
+A01064,P0640,D001,2025-08-15,General Medicine,Completed
+A01065,P0515,D001,2026-03-13,General Medicine,Completed
+A01066,P0691,D015,2026-04-12,Orthopedics,Cancelled
+A01067,P0527,D001,2026-09-05,General Medicine,Cancelled
+A01068,P0017,D005,2025-12-10,Neurology,Scheduled
+A01069,P0036,D019,2025-12-25,Orthopedics,Completed
+A01070,P0959,D022,2025-12-26,General Medicine,Cancelled
+A01071,P0910,D009,2025-03-23,Neurology,Completed
+A01072,P0586,D024,2025-03-06,Dermatology,Completed
+A01073,P0175,D019,2025-01-15,Orthopedics,Completed
+A01074,P0782,D007,2026-04-21,Neurology,Completed
+A01075,P0144,D022,2025-10-27,Neurology,Cancelled
+A01076,P0378,D018,2026-09-11,Dermatology,Completed
+A01077,P0330,D025,2026-05-17,Orthopedics,Completed
+A01078,P0013,D005,2025-04-11,Neurology,Scheduled
+A01079,P0808,D007,2025-03-13,Dermatology,Completed
+A01080,P0510,D010,2025-09-19,Cardiology,Scheduled
+A01081,P0317,D011,2026-10-20,Cardiology,Cancelled
+A01082,P0508,D027,2025-02-04,General Medicine,Cancelled
+A01083,P0001,D022,2025-05-14,Dermatology,Cancelled
+A01084,P0437,D017,2025-01-22,Orthopedics,Completed
+A01085,P0520,D017,2025-10-23,Cardiology,Completed
+A01086,P0340,D027,2026-12-08,Orthopedics,Cancelled
+A01087,P0831,D014,2026-05-04,Orthopedics,Cancelled
+A01088,P0250,D007,2025-12-19,Orthopedics,Completed
+A01089,P0138,D005,2025-04-14,Cardiology,Completed
+A01090,P0528,D010,2025-09-11,Orthopedics,Completed
+A01091,P0888,D020,2026-01-10,Orthopedics,Completed
+A01092,P0376,D015,2025-07-16,Neurology,Completed
+A01093,P0047,D013,2026-05-19,Cardiology,Cancelled
+A01094,P0970,D015,2026-12-01,General Medicine,Cancelled
+A01095,P0445,D030,2025-05-28,Dermatology,Completed
+A01096,P0173,D030,2025-06-30,Dermatology,Completed
+A01097,P0616,D005,2025-04-01,Dermatology,Completed
+A01098,P0320,D004,2026-06-03,Dermatology,Completed
+A01099,P0938,D008,2025-11-26,Cardiology,Completed
+A01100,P0294,D026,2025-07-22,Orthopedics,Completed
+A01101,P0551,D014,2025-06-06,General Medicine,Completed
+A01102,P0544,D026,2025-02-20,Neurology,Completed
+A01103,P0243,D020,2025-12-06,General Medicine,Completed
+A01104,P0500,D017,2026-05-03,Cardiology,Completed
+A01105,P0110,D009,2025-06-17,Neurology,Completed
+A01106,P0644,D011,2025-01-02,Neurology,Completed
+A01107,P0759,D005,2025-12-04,Dermatology,Completed
+A01108,P0951,D016,2026-04-28,Cardiology,Completed
+A01109,P0326,D009,2025-09-04,Neurology,Completed
+A01110,P0286,D009,2025-06-28,Dermatology,Completed
+A01111,P0549,D002,2025-04-21,Neurology,Scheduled
+A01112,P0693,D024,2026-06-17,General Medicine,Completed
+A01113,P0993,D029,2026-09-08,General Medicine,Completed
+A01114,P0026,D015,2026-07-04,Neurology,Completed
+A01115,P0239,D017,2026-01-05,Orthopedics,Cancelled
+A01116,P0263,D028,2026-06-02,Neurology,Scheduled
+A01117,P0256,D016,2025-10-11,Neurology,Completed
+A01118,P0464,D019,2025-01-18,Dermatology,Completed
+A01119,P0873,D013,2025-09-20,Neurology,Completed
+A01120,P0031,D016,2026-05-18,Cardiology,Completed
+A01121,P0816,D016,2026-04-08,Neurology,Completed
+A01122,P0618,D022,2026-12-08,General Medicine,Completed
+A01123,P0616,D019,2026-12-14,Neurology,Scheduled
+A01124,P0679,D016,2025-06-23,Neurology,Scheduled
+A01125,P0116,D003,2025-01-07,Dermatology,Completed
+A01126,P0747,D028,2025-07-15,Cardiology,Scheduled
+A01127,P0249,D027,2026-09-18,Neurology,Completed
+A01128,P0517,D006,2026-08-04,Cardiology,Completed
+A01129,P0677,D009,2025-03-12,General Medicine,Scheduled
+A01130,P0604,D030,2025-04-25,General Medicine,Completed
+A01131,P0324,D010,2026-02-07,Dermatology,Completed
+A01132,P0397,D025,2026-04-17,Neurology,Completed
+A01133,P0477,D024,2026-12-03,Dermatology,Completed
+A01134,P0042,D026,2026-06-24,Dermatology,Completed
+A01135,P0727,D001,2025-06-01,General Medicine,Completed
+A01136,P0100,D015,2025-01-27,Cardiology,Completed
+A01137,P0459,D017,2026-03-29,Dermatology,Completed
+A01138,P0655,D026,2026-01-31,Cardiology,Completed
+A01139,P0081,D007,2026-10-21,Orthopedics,Cancelled
+A01140,P0996,D010,2026-02-16,General Medicine,Completed
+A01141,P0378,D006,2025-12-24,Cardiology,Completed
+A01142,P0016,D023,2025-08-05,Cardiology,Cancelled
+A01143,P0659,D030,2025-03-03,General Medicine,Cancelled
+A01144,P0558,D005,2026-09-18,Cardiology,Completed
+A01145,P0641,D007,2026-08-13,Dermatology,Scheduled
+A01146,P0752,D010,2025-04-27,Orthopedics,Cancelled
+A01147,P0476,D027,2026-05-18,Neurology,Completed
+A01148,P0827,D014,2025-09-18,General Medicine,Cancelled
+A01149,P0371,D009,2025-11-09,General Medicine,Cancelled
+A01150,P0546,D010,2026-08-29,Neurology,Completed
+A01151,P0159,D018,2026-08-25,Cardiology,Completed
+A01152,P0620,D012,2025-05-17,Cardiology,Cancelled
+A01153,P0262,D005,2025-08-08,Cardiology,Scheduled
+A01154,P0697,D025,2026-08-10,General Medicine,Completed
+A01155,P0802,D013,2026-10-17,Orthopedics,Cancelled
+A01156,P0859,D008,2025-02-26,Dermatology,Cancelled
+A01157,P0930,D022,2026-08-19,Neurology,Scheduled
+A01158,P0123,D023,2025-12-16,General Medicine,Scheduled
+A01159,P0138,D005,2026-02-26,Dermatology,Completed
+A01160,P0927,D003,2025-02-23,Dermatology,Completed
+A01161,P0381,D002,2026-05-01,Orthopedics,Completed
+A01162,P0027,D023,2026-04-30,Dermatology,Completed
+A01163,P0287,D019,2026-04-19,Orthopedics,Completed
+A01164,P0837,D024,2026-07-19,Neurology,Cancelled
+A01165,P0355,D019,2026-11-07,Orthopedics,Scheduled
+A01166,P0077,D013,2026-08-30,Neurology,Completed
+A01167,P0723,D018,2026-06-16,General Medicine,Cancelled
+A01168,P0195,D022,2026-12-02,Dermatology,Completed
+A01169,P0353,D012,2026-04-27,Dermatology,Completed
+A01170,P0004,D028,2026-04-25,Dermatology,Completed
+A01171,P0602,D027,2026-01-23,Orthopedics,Completed
+A01172,P0446,D025,2026-07-04,General Medicine,Completed
+A01173,P0868,D030,2025-02-20,Neurology,Cancelled
+A01174,P0335,D012,2025-12-28,Orthopedics,Completed
+A01175,P0205,D004,2025-10-31,Cardiology,Completed
+A01176,P0166,D015,2026-10-14,Neurology,Completed
+A01177,P0201,D023,2025-02-21,Orthopedics,Completed
+A01178,P0452,D024,2026-04-05,Orthopedics,Scheduled
+A01179,P0088,D012,2025-05-12,General Medicine,Scheduled
+A01180,P0403,D009,2026-09-23,Dermatology,Completed
+A01181,P0855,D014,2026-09-01,Orthopedics,Completed
+A01182,P0768,D025,2025-06-18,Orthopedics,Completed
+A01183,P0638,D002,2026-09-15,Dermatology,Completed
+A01184,P0894,D010,2025-12-21,Dermatology,Completed
+A01185,P0781,D007,2026-11-25,Neurology,Completed
+A01186,P0653,D025,2026-06-06,Orthopedics,Completed
+A01187,P0864,D015,2025-01-25,Orthopedics,Completed
+A01188,P0125,D003,2025-05-25,Cardiology,Completed
+A01189,P0819,D008,2025-10-16,General Medicine,Completed
+A01190,P0296,D002,2025-05-31,Orthopedics,Completed
+A01191,P0734,D015,2025-04-05,Neurology,Completed
+A01192,P0914,D030,2026-11-30,Dermatology,Completed
+A01193,P0497,D018,2026-09-13,Dermatology,Completed
+A01194,P0089,D027,2025-11-07,General Medicine,Completed
+A01195,P0371,D023,2025-06-03,Cardiology,Cancelled
+A01196,P0407,D027,2025-05-10,Orthopedics,Scheduled
+A01197,P0937,D010,2026-10-16,Cardiology,Completed
+A01198,P0943,D029,2025-08-25,Orthopedics,Scheduled
+A01199,P0569,D008,2025-01-09,Orthopedics,Cancelled
+A01200,P0951,D014,2025-10-11,Orthopedics,Completed
+A01201,P0437,D021,2025-11-21,General Medicine,Completed
+A01202,P0412,D009,2026-03-21,Orthopedics,Completed
+A01203,P0837,D008,2025-08-30,Orthopedics,Completed
+A01204,P0668,D004,2026-10-22,Cardiology,Scheduled
+A01205,P0523,D001,2026-04-05,Neurology,Completed
+A01206,P0457,D016,2026-12-06,General Medicine,Completed
+A01207,P0706,D030,2025-09-20,Orthopedics,Completed
+A01208,P0754,D007,2026-04-11,General Medicine,Completed
+A01209,P0491,D014,2025-09-18,Orthopedics,Completed
+A01210,P0032,D029,2026-05-15,Orthopedics,Completed
+A01211,P0102,D024,2026-06-17,Orthopedics,Completed
+A01212,P0145,D001,2025-08-18,Orthopedics,Cancelled
+A01213,P0463,D016,2026-11-01,Cardiology,Completed
+A01214,P0615,D005,2026-09-05,Cardiology,Completed
+A01215,P0804,D008,2026-10-01,Orthopedics,Cancelled
+A01216,P0233,D008,2025-06-05,Orthopedics,Completed
+A01217,P0787,D019,2026-05-28,Orthopedics,Completed
+A01218,P0667,D006,2025-03-17,Orthopedics,Cancelled
+A01219,P0052,D008,2025-03-17,Neurology,Completed
+A01220,P0352,D007,2026-11-26,Dermatology,Completed
+A01221,P0303,D011,2025-04-20,Dermatology,Completed
+A01222,P0887,D020,2026-09-09,Cardiology,Completed
+A01223,P0922,D012,2025-11-04,Orthopedics,Completed
+A01224,P0820,D010,2025-08-05,Dermatology,Completed
+A01225,P0529,D016,2025-02-22,Dermatology,Completed
+A01226,P0493,D019,2026-04-28,Neurology,Completed
+A01227,P0312,D001,2026-05-31,General Medicine,Completed
+A01228,P0773,D027,2025-11-30,Dermatology,Completed
+A01229,P0087,D028,2026-08-02,Orthopedics,Completed
+A01230,P0272,D019,2025-08-19,Dermatology,Scheduled
+A01231,P0136,D018,2026-01-29,General Medicine,Completed
+A01232,P0495,D021,2025-07-24,Neurology,Completed
+A01233,P0300,D014,2026-02-20,Cardiology,Completed
+A01234,P0198,D011,2025-04-08,Orthopedics,Completed
+A01235,P0377,D011,2025-12-06,Cardiology,Completed
+A01236,P0861,D005,2026-01-28,General Medicine,Cancelled
+A01237,P0559,D026,2026-02-02,General Medicine,Completed
+A01238,P0824,D010,2025-11-15,Dermatology,Completed
+A01239,P0914,D009,2026-04-05,General Medicine,Completed
+A01240,P0903,D029,2026-01-01,Cardiology,Cancelled
+A01241,P0352,D016,2025-07-22,Dermatology,Completed
+A01242,P0878,D019,2025-06-03,Orthopedics,Completed
+A01243,P0910,D008,2026-04-08,Neurology,Cancelled
+A01244,P0960,D009,2026-11-02,Neurology,Cancelled
+A01245,P0352,D022,2026-06-22,Orthopedics,Completed
+A01246,P0229,D014,2026-04-01,Dermatology,Scheduled
+A01247,P0585,D005,2026-10-20,Cardiology,Scheduled
+A01248,P0932,D026,2026-10-05,Dermatology,Completed
+A01249,P0901,D013,2025-12-28,General Medicine,Cancelled
+A01250,P0572,D021,2025-03-20,Cardiology,Completed
+A01251,P0150,D011,2026-03-29,General Medicine,Completed
+A01252,P0423,D017,2026-03-21,Dermatology,Completed
+A01253,P0715,D024,2025-07-18,Neurology,Scheduled
+A01254,P0561,D027,2026-08-30,Dermatology,Completed
+A01255,P0346,D007,2026-09-14,Dermatology,Completed
+A01256,P0343,D021,2025-08-25,Dermatology,Completed
+A01257,P0060,D028,2025-12-07,Cardiology,Completed
+A01258,P0289,D020,2025-05-20,Cardiology,Scheduled
+A01259,P0670,D005,2025-05-08,Dermatology,Cancelled
+A01260,P0242,D006,2025-07-09,Neurology,Completed
+A01261,P0994,D007,2025-09-19,Neurology,Scheduled
+A01262,P0083,D004,2025-07-14,Orthopedics,Cancelled
+A01263,P0589,D023,2025-04-19,Dermatology,Completed
+A01264,P0497,D029,2025-11-16,Cardiology,Completed
+A01265,P0834,D016,2026-03-22,General Medicine,Completed
+A01266,P0888,D018,2025-08-21,Orthopedics,Completed
+A01267,P0544,D024,2026-01-16,Cardiology,Completed
+A01268,P0631,D013,2025-07-13,Cardiology,Completed
+A01269,P0699,D015,2026-05-18,General Medicine,Scheduled
+A01270,P0521,D018,2026-04-09,Cardiology,Completed
+A01271,P0185,D010,2026-11-17,Orthopedics,Scheduled
+A01272,P0429,D002,2025-02-07,Dermatology,Scheduled
+A01273,P0242,D018,2026-09-02,Orthopedics,Completed
+A01274,P0465,D025,2025-09-01,Neurology,Completed
+A01275,P0616,D003,2025-02-17,Cardiology,Cancelled
+A01276,P0210,D007,2026-05-08,Dermatology,Cancelled
+A01277,P0250,D008,2025-05-03,Orthopedics,Completed
+A01278,P0823,D025,2025-05-06,Cardiology,Completed
+A01279,P0378,D016,2026-12-01,Cardiology,Completed
+A01280,P0199,D017,2025-06-07,Orthopedics,Cancelled
+A01281,P0714,D020,2026-01-26,Cardiology,Cancelled
+A01282,P0717,D009,2025-05-24,Neurology,Completed
+A01283,P0827,D022,2025-03-30,Cardiology,Completed
+A01284,P0760,D001,2025-01-01,Dermatology,Completed
+A01285,P0992,D004,2025-01-12,Dermatology,Scheduled
+A01286,P0575,D025,2025-12-05,Dermatology,Scheduled
+A01287,P0287,D020,2025-11-06,Cardiology,Cancelled
+A01288,P0863,D006,2025-01-28,Neurology,Completed
+A01289,P0265,D014,2025-09-07,Neurology,Completed
+A01290,P0292,D002,2025-07-14,Dermatology,Completed
+A01291,P0829,D021,2026-02-12,General Medicine,Completed
+A01292,P0882,D023,2026-12-12,Neurology,Completed
+A01293,P0340,D009,2026-05-09,Dermatology,Cancelled
+A01294,P0730,D011,2026-10-18,Orthopedics,Completed
+A01295,P0923,D008,2025-05-18,General Medicine,Completed
+A01296,P0799,D012,2025-06-03,Cardiology,Scheduled
+A01297,P0005,D009,2026-06-21,General Medicine,Completed
+A01298,P0665,D008,2025-08-10,Orthopedics,Completed
+A01299,P0170,D013,2026-08-30,Neurology,Scheduled
+A01300,P0847,D026,2025-11-28,Cardiology,Completed
+A01301,P0068,D023,2025-05-24,General Medicine,Completed
+A01302,P0994,D009,2026-08-26,General Medicine,Completed
+A01303,P0178,D029,2026-01-29,Cardiology,Scheduled
+A01304,P0421,D007,2026-07-28,Orthopedics,Completed
+A01305,P0235,D028,2025-11-19,Dermatology,Completed
+A01306,P0814,D010,2025-04-01,Orthopedics,Completed
+A01307,P0394,D017,2026-05-02,Cardiology,Completed
+A01308,P0745,D007,2025-03-30,Neurology,Cancelled
+A01309,P0068,D023,2026-04-19,Neurology,Completed
+A01310,P0453,D010,2025-10-25,Neurology,Completed
+A01311,P0912,D027,2026-07-20,General Medicine,Completed
+A01312,P0927,D003,2026-09-14,Neurology,Completed
+A01313,P0209,D016,2025-10-18,Dermatology,Completed
+A01314,P0395,D005,2026-09-22,General Medicine,Completed
+A01315,P0410,D027,2025-03-21,Dermatology,Completed
+A01316,P0566,D013,2025-03-18,Dermatology,Completed
+A01317,P0538,D021,2026-12-11,Cardiology,Scheduled
+A01318,P0106,D027,2026-02-15,Cardiology,Scheduled
+A01319,P0763,D017,2025-11-18,Dermatology,Completed
+A01320,P0226,D002,2025-04-22,Dermatology,Completed
+A01321,P0315,D007,2025-07-26,Dermatology,Completed
+A01322,P0841,D007,2026-05-05,Orthopedics,Completed
+A01323,P0690,D028,2026-08-10,Orthopedics,Completed
+A01324,P0397,D028,2026-10-17,Cardiology,Scheduled
+A01325,P0913,D015,2025-10-19,Neurology,Cancelled
+A01326,P0395,D027,2025-11-21,Orthopedics,Completed
+A01327,P0566,D008,2025-04-27,Cardiology,Scheduled
+A01328,P0246,D021,2025-03-01,Cardiology,Completed
+A01329,P0184,D012,2025-11-09,Cardiology,Completed
+A01330,P0492,D008,2026-02-18,Neurology,Completed
+A01331,P0564,D008,2025-03-16,General Medicine,Completed
+A01332,P0806,D013,2025-10-19,Dermatology,Scheduled
+A01333,P0391,D011,2026-04-04,General Medicine,Completed
+A01334,P0896,D007,2026-08-02,Neurology,Completed
+A01335,P0608,D011,2026-11-02,Orthopedics,Completed
+A01336,P0071,D004,2025-09-01,General Medicine,Scheduled
+A01337,P0740,D030,2025-10-07,Neurology,Completed
+A01338,P0575,D012,2026-09-17,Dermatology,Completed
+A01339,P0390,D004,2026-05-10,Dermatology,Completed
+A01340,P0468,D018,2025-07-15,General Medicine,Scheduled
+A01341,P0302,D027,2026-05-05,General Medicine,Completed
+A01342,P0615,D011,2025-04-23,Dermatology,Completed
+A01343,P0567,D026,2025-11-17,Orthopedics,Scheduled
+A01344,P0448,D019,2025-08-07,General Medicine,Completed
+A01345,P0286,D023,2026-12-10,Dermatology,Completed
+A01346,P0399,D009,2025-01-25,Neurology,Completed
+A01347,P0498,D002,2026-09-04,Dermatology,Completed
+A01348,P0472,D011,2025-07-20,Orthopedics,Completed
+A01349,P0310,D028,2025-01-26,Neurology,Completed
+A01350,P0582,D024,2026-04-17,Orthopedics,Completed
+A01351,P0227,D024,2026-04-30,Dermatology,Completed
+A01352,P0501,D027,2025-04-12,General Medicine,Completed
+A01353,P0122,D012,2025-01-28,Orthopedics,Scheduled
+A01354,P0473,D010,2025-03-21,Cardiology,Completed
+A01355,P0784,D028,2025-10-19,General Medicine,Completed
+A01356,P0818,D018,2025-04-05,Orthopedics,Completed
+A01357,P0695,D009,2026-05-17,Neurology,Cancelled
+A01358,P0746,D009,2025-02-25,Dermatology,Completed
+A01359,P0066,D027,2026-07-18,Neurology,Completed
+A01360,P0342,D002,2026-09-17,Neurology,Completed
+A01361,P0655,D002,2026-05-27,General Medicine,Completed
+A01362,P0801,D023,2026-11-06,General Medicine,Cancelled
+A01363,P0583,D001,2026-11-02,Orthopedics,Scheduled
+A01364,P0854,D006,2025-02-03,Neurology,Cancelled
+A01365,P0274,D030,2025-09-02,General Medicine,Completed
+A01366,P0154,D013,2026-06-27,Cardiology,Completed
+A01367,P0087,D022,2025-08-31,Dermatology,Completed
+A01368,P0583,D015,2026-06-11,Orthopedics,Cancelled
+A01369,P0666,D003,2026-07-07,General Medicine,Scheduled
+A01370,P0286,D006,2026-12-13,Orthopedics,Scheduled
+A01371,P0784,D023,2025-08-24,General Medicine,Completed
+A01372,P0740,D003,2025-09-06,Cardiology,Cancelled
+A01373,P0361,D018,2025-01-18,Dermatology,Completed
+A01374,P0239,D011,2025-07-23,Cardiology,Cancelled
+A01375,P0743,D012,2025-07-20,Dermatology,Completed
+A01376,P0672,D029,2025-11-20,Cardiology,Completed
+A01377,P0171,D019,2025-10-28,General Medicine,Completed
+A01378,P0256,D019,2026-09-04,Dermatology,Scheduled
+A01379,P0486,D011,2026-07-07,Cardiology,Completed
+A01380,P0512,D012,2026-06-05,General Medicine,Completed
+A01381,P0166,D021,2025-01-04,Neurology,Completed
+A01382,P0949,D002,2025-12-03,Orthopedics,Completed
+A01383,P0389,D008,2026-06-05,Cardiology,Scheduled
+A01384,P0382,D019,2025-06-24,Cardiology,Completed
+A01385,P0061,D019,2025-10-31,Neurology,Completed
+A01386,P0876,D003,2026-06-04,Orthopedics,Cancelled
+A01387,P0236,D024,2026-07-22,Orthopedics,Completed
+A01388,P0987,D017,2026-09-03,General Medicine,Completed
+A01389,P0497,D008,2025-11-03,Cardiology,Completed
+A01390,P0875,D023,2025-10-13,Dermatology,Completed
+A01391,P0180,D030,2025-10-01,Cardiology,Completed
+A01392,P0166,D013,2026-04-23,Neurology,Completed
+A01393,P0802,D009,2025-10-27,Cardiology,Completed
+A01394,P0820,D009,2025-10-13,Cardiology,Cancelled
+A01395,P0544,D018,2025-05-01,Orthopedics,Scheduled
+A01396,P0033,D002,2025-12-08,General Medicine,Scheduled
+A01397,P0944,D015,2025-06-19,Dermatology,Completed
+A01398,P0394,D001,2026-01-10,General Medicine,Completed
+A01399,P0936,D002,2026-09-27,Orthopedics,Scheduled
+A01400,P0871,D013,2026-07-08,Cardiology,Cancelled
+A01401,P0852,D023,2025-12-08,Neurology,Completed
+A01402,P0689,D027,2026-11-29,General Medicine,Completed
+A01403,P0674,D003,2026-12-01,Cardiology,Completed
+A01404,P0533,D008,2025-11-14,Cardiology,Completed
+A01405,P0025,D013,2026-06-30,General Medicine,Completed
+A01406,P0388,D018,2025-09-02,Cardiology,Completed
+A01407,P0731,D030,2026-09-20,General Medicine,Scheduled
+A01408,P0813,D021,2025-09-24,Dermatology,Completed
+A01409,P0560,D017,2025-07-04,Dermatology,Completed
+A01410,P0710,D002,2025-04-06,Orthopedics,Completed
+A01411,P0022,D003,2026-08-25,Cardiology,Cancelled
+A01412,P0469,D005,2025-08-01,Orthopedics,Cancelled
+A01413,P0508,D020,2026-08-04,General Medicine,Completed
+A01414,P0893,D010,2025-03-03,General Medicine,Completed
+A01415,P0312,D008,2025-12-24,Orthopedics,Completed
+A01416,P0230,D021,2025-11-02,General Medicine,Cancelled
+A01417,P0353,D025,2025-11-10,Dermatology,Completed
+A01418,P0171,D014,2025-04-30,Cardiology,Scheduled
+A01419,P0559,D027,2025-02-22,Dermatology,Completed
+A01420,P0643,D023,2025-09-05,Dermatology,Completed
+A01421,P0802,D022,2025-12-02,Orthopedics,Completed
+A01422,P0972,D027,2026-07-21,Dermatology,Completed
+A01423,P0074,D006,2025-11-27,General Medicine,Completed
+A01424,P0248,D023,2025-06-25,Orthopedics,Completed
+A01425,P0301,D029,2025-07-07,Neurology,Cancelled
+A01426,P0250,D030,2026-03-13,General Medicine,Completed
+A01427,P0828,D018,2025-11-08,General Medicine,Scheduled
+A01428,P0140,D023,2026-10-06,Dermatology,Completed
+A01429,P0030,D027,2025-11-10,Dermatology,Completed
+A01430,P0861,D026,2026-02-09,Cardiology,Scheduled
+A01431,P0962,D027,2025-02-15,Orthopedics,Cancelled
+A01432,P0227,D025,2025-05-19,Cardiology,Completed
+A01433,P0333,D012,2026-08-31,Orthopedics,Cancelled
+A01434,P0504,D022,2025-09-04,General Medicine,Completed
+A01435,P0526,D013,2025-10-28,Neurology,Completed
+A01436,P0991,D025,2026-02-26,General Medicine,Completed
+A01437,P0405,D025,2025-02-11,Cardiology,Completed
+A01438,P0013,D029,2025-12-28,Cardiology,Completed
+A01439,P0423,D018,2025-09-05,General Medicine,Completed
+A01440,P0557,D015,2025-04-17,Cardiology,Scheduled
+A01441,P0517,D005,2025-10-26,Dermatology,Scheduled
+A01442,P0513,D020,2025-11-16,Dermatology,Cancelled
+A01443,P0923,D017,2025-05-14,Neurology,Cancelled
+A01444,P0808,D016,2026-01-23,Cardiology,Completed
+A01445,P0252,D021,2026-06-17,Neurology,Completed
+A01446,P0356,D026,2025-07-10,Cardiology,Completed
+A01447,P0668,D005,2026-11-22,Dermatology,Completed
+A01448,P0411,D013,2026-03-14,General Medicine,Completed
+A01449,P0429,D022,2026-07-06,General Medicine,Completed
+A01450,P0168,D025,2025-02-20,General Medicine,Completed
+A01451,P0255,D024,2026-07-02,Dermatology,Completed
+A01452,P0741,D024,2025-08-29,General Medicine,Completed
+A01453,P0843,D026,2026-05-23,Dermatology,Completed
+A01454,P0785,D029,2026-07-29,Dermatology,Completed
+A01455,P0308,D019,2025-06-28,General Medicine,Scheduled
+A01456,P0137,D008,2025-07-05,Neurology,Completed
+A01457,P0160,D017,2025-02-12,Orthopedics,Cancelled
+A01458,P0394,D022,2026-03-09,General Medicine,Cancelled
+A01459,P0518,D004,2026-07-07,Neurology,Completed
+A01460,P0893,D023,2025-10-20,Neurology,Completed
+A01461,P0899,D017,2025-04-25,Cardiology,Completed
+A01462,P0003,D029,2025-08-14,Neurology,Completed
+A01463,P0708,D007,2025-10-15,Orthopedics,Completed
+A01464,P0299,D028,2026-10-17,General Medicine,Scheduled
+A01465,P0198,D014,2025-03-30,Cardiology,Scheduled
+A01466,P0556,D018,2025-09-03,Dermatology,Completed
+A01467,P0034,D020,2026-04-01,Dermatology,Completed
+A01468,P0335,D018,2025-06-18,General Medicine,Completed
+A01469,P0553,D028,2026-09-24,Dermatology,Cancelled
+A01470,P0273,D006,2026-10-12,Cardiology,Completed
+A01471,P0594,D022,2025-09-29,Orthopedics,Completed
+A01472,P0461,D030,2026-06-17,General Medicine,Cancelled
+A01473,P0800,D007,2026-06-24,General Medicine,Completed
+A01474,P0182,D008,2026-05-02,Dermatology,Completed
+A01475,P0058,D015,2025-05-14,General Medicine,Completed
+A01476,P0530,D022,2025-02-05,Dermatology,Completed
+A01477,P0257,D029,2025-09-05,Cardiology,Completed
+A01478,P0707,D024,2025-04-04,General Medicine,Completed
+A01479,P0094,D024,2025-07-28,Cardiology,Completed
+A01480,P0576,D014,2026-04-01,Neurology,Scheduled
+A01481,P0990,D020,2026-02-25,Neurology,Completed
+A01482,P0094,D007,2025-05-30,Dermatology,Scheduled
+A01483,P0302,D014,2025-01-13,Cardiology,Completed
+A01484,P0845,D006,2025-06-11,Dermatology,Cancelled
+A01485,P0534,D001,2025-11-21,General Medicine,Completed
+A01486,P0175,D026,2026-07-11,Dermatology,Cancelled
+A01487,P0214,D025,2025-09-18,Neurology,Completed
+A01488,P0765,D016,2025-07-24,General Medicine,Completed
+A01489,P0861,D001,2026-01-29,Neurology,Completed
+A01490,P0361,D003,2025-02-21,Dermatology,Completed
+A01491,P0474,D004,2025-06-10,Orthopedics,Scheduled
+A01492,P0783,D022,2025-01-27,Cardiology,Scheduled
+A01493,P0177,D007,2026-01-11,Cardiology,Cancelled
+A01494,P0207,D008,2025-11-13,Cardiology,Completed
+A01495,P0775,D026,2026-02-20,General Medicine,Scheduled
+A01496,P0187,D027,2026-03-17,General Medicine,Cancelled
+A01497,P0771,D023,2025-10-10,Orthopedics,Completed
+A01498,P0498,D010,2026-09-13,General Medicine,Completed
+A01499,P0991,D018,2026-10-18,Cardiology,Completed
+A01500,P0033,D007,2025-03-21,General Medicine,Completed
+A01501,P0946,D026,2026-10-19,Neurology,Completed
+A01502,P0226,D003,2025-05-21,Cardiology,Cancelled
+A01503,P0036,D023,2025-06-27,Dermatology,Completed
+A01504,P0725,D016,2026-01-14,Neurology,Completed
+A01505,P0533,D023,2025-01-21,Neurology,Completed
+A01506,P0838,D014,2025-09-17,Dermatology,Cancelled
+A01507,P0109,D005,2025-05-19,Neurology,Scheduled
+A01508,P0081,D023,2025-12-11,Dermatology,Cancelled
+A01509,P0568,D019,2026-08-05,Cardiology,Completed
+A01510,P0883,D014,2026-10-22,Cardiology,Completed
+A01511,P0406,D012,2025-06-01,Neurology,Completed
+A01512,P0798,D011,2026-01-25,Dermatology,Completed
+A01513,P0907,D015,2025-12-05,Neurology,Completed
+A01514,P0870,D008,2025-10-24,Cardiology,Completed
+A01515,P0509,D009,2026-03-28,Dermatology,Cancelled
+A01516,P0699,D009,2026-12-08,Orthopedics,Completed
+A01517,P0526,D001,2025-10-17,Orthopedics,Scheduled
+A01518,P0675,D028,2025-02-16,Neurology,Completed
+A01519,P0568,D008,2026-10-17,Cardiology,Completed
+A01520,P0526,D005,2026-10-28,Cardiology,Completed
+A01521,P0437,D005,2025-08-19,Dermatology,Completed
+A01522,P0653,D030,2025-12-25,Cardiology,Completed
+A01523,P0752,D015,2026-09-08,Neurology,Completed
+A01524,P0920,D010,2025-12-26,General Medicine,Completed
+A01525,P0614,D013,2025-12-10,Neurology,Completed
+A01526,P0101,D003,2026-10-21,Dermatology,Completed
+A01527,P0588,D010,2026-08-15,Neurology,Cancelled
+A01528,P0316,D008,2025-12-29,General Medicine,Cancelled
+A01529,P0027,D025,2025-04-26,General Medicine,Completed
+A01530,P0073,D002,2025-11-10,Orthopedics,Completed
+A01531,P0592,D013,2026-04-28,Dermatology,Completed
+A01532,P0945,D024,2025-07-14,Orthopedics,Completed
+A01533,P0506,D026,2026-01-19,General Medicine,Completed
+A01534,P0446,D016,2026-04-16,Neurology,Completed
+A01535,P0089,D007,2025-03-02,General Medicine,Completed
+A01536,P0676,D011,2026-02-11,Dermatology,Scheduled
+A01537,P0056,D007,2026-06-11,Dermatology,Completed
+A01538,P0842,D020,2025-06-03,Neurology,Cancelled
+A01539,P0817,D009,2026-01-27,General Medicine,Completed
+A01540,P0992,D019,2026-05-22,Dermatology,Completed
+A01541,P0285,D020,2025-02-01,General Medicine,Scheduled
+A01542,P0162,D029,2026-04-05,General Medicine,Completed
+A01543,P0300,D012,2025-07-05,Cardiology,Completed
+A01544,P0800,D029,2025-10-11,General Medicine,Scheduled
+A01545,P0219,D013,2026-04-08,General Medicine,Completed
+A01546,P0888,D021,2025-01-04,Neurology,Completed
+A01547,P0155,D020,2025-01-12,General Medicine,Completed
+A01548,P0049,D025,2025-11-15,Orthopedics,Completed
+A01549,P0220,D015,2026-11-10,Neurology,Completed
+A01550,P0755,D024,2025-01-05,Neurology,Completed
+A01551,P0603,D011,2026-07-18,Neurology,Scheduled
+A01552,P0355,D015,2025-02-23,Cardiology,Completed
+A01553,P0657,D015,2025-12-16,Dermatology,Completed
+A01554,P0649,D022,2025-11-04,Dermatology,Completed
+A01555,P0555,D019,2025-12-01,Dermatology,Completed
+A01556,P0515,D003,2025-02-28,Orthopedics,Scheduled
+A01557,P0102,D025,2026-06-23,Neurology,Completed
+A01558,P0260,D023,2025-07-16,Dermatology,Completed
+A01559,P0528,D004,2026-07-05,General Medicine,Scheduled
+A01560,P0136,D029,2026-04-14,Cardiology,Scheduled
+A01561,P0476,D020,2026-01-29,Neurology,Scheduled
+A01562,P0117,D003,2025-08-09,General Medicine,Completed
+A01563,P0788,D015,2026-04-11,General Medicine,Completed
+A01564,P0104,D026,2026-12-14,General Medicine,Completed
+A01565,P0093,D009,2026-10-22,Cardiology,Completed
+A01566,P0638,D028,2026-10-17,Orthopedics,Scheduled
+A01567,P0221,D013,2025-06-06,Cardiology,Completed
+A01568,P0352,D007,2026-02-22,General Medicine,Completed
+A01569,P0315,D011,2025-10-12,Orthopedics,Scheduled
+A01570,P0217,D016,2026-11-22,Neurology,Scheduled
+A01571,P0762,D021,2026-11-10,Cardiology,Completed
+A01572,P0692,D028,2026-09-12,Dermatology,Scheduled
+A01573,P0239,D006,2025-04-27,General Medicine,Completed
+A01574,P0687,D029,2025-08-16,General Medicine,Completed
+A01575,P0714,D016,2026-05-23,General Medicine,Completed
+A01576,P0540,D004,2026-06-20,General Medicine,Scheduled
+A01577,P0579,D028,2025-09-08,Dermatology,Scheduled
+A01578,P0935,D011,2025-04-08,General Medicine,Completed
+A01579,P0454,D019,2025-04-08,General Medicine,Completed
+A01580,P0386,D021,2026-05-04,Orthopedics,Completed
+A01581,P0540,D001,2025-11-21,Dermatology,Completed
+A01582,P0836,D007,2025-12-17,General Medicine,Cancelled
+A01583,P0710,D021,2026-08-06,Cardiology,Completed
+A01584,P0076,D010,2025-01-13,Dermatology,Cancelled
+A01585,P0460,D001,2026-06-23,Neurology,Completed
+A01586,P0740,D001,2025-07-15,Cardiology,Completed
+A01587,P0224,D025,2026-10-27,Cardiology,Completed
+A01588,P0989,D005,2026-11-14,Cardiology,Scheduled
+A01589,P0809,D004,2025-12-25,General Medicine,Completed
+A01590,P0847,D017,2025-08-14,Dermatology,Completed
+A01591,P0082,D004,2025-06-16,Cardiology,Completed
+A01592,P0580,D020,2025-05-10,Dermatology,Scheduled
+A01593,P0528,D017,2026-12-15,Dermatology,Cancelled
+A01594,P0627,D020,2025-05-14,Orthopedics,Cancelled
+A01595,P0851,D015,2025-11-15,Dermatology,Completed
+A01596,P0354,D024,2025-12-09,General Medicine,Scheduled
+A01597,P0534,D020,2026-04-30,Orthopedics,Completed
+A01598,P0680,D013,2026-08-25,Dermatology,Cancelled
+A01599,P0754,D001,2026-02-03,Orthopedics,Completed
+A01600,P0771,D009,2026-06-26,Neurology,Completed
+A01601,P0337,D004,2026-02-09,General Medicine,Scheduled
+A01602,P0999,D001,2025-11-08,Orthopedics,Scheduled
+A01603,P0010,D009,2025-04-23,Dermatology,Completed
+A01604,P0493,D007,2025-05-30,Dermatology,Completed
+A01605,P0609,D003,2025-11-05,Dermatology,Scheduled
+A01606,P0062,D010,2025-02-02,Dermatology,Scheduled
+A01607,P0452,D016,2025-08-14,Dermatology,Cancelled
+A01608,P0596,D006,2025-11-27,Orthopedics,Completed
+A01609,P0608,D009,2025-12-04,Dermatology,Completed
+A01610,P0120,D001,2026-08-05,Orthopedics,Scheduled
+A01611,P0278,D002,2026-11-22,Neurology,Cancelled
+A01612,P0245,D005,2026-06-05,Dermatology,Cancelled
+A01613,P0640,D014,2025-02-26,General Medicine,Completed
+A01614,P0329,D020,2025-10-19,Dermatology,Completed
+A01615,P0572,D024,2026-06-06,Dermatology,Completed
+A01616,P0732,D019,2026-03-01,General Medicine,Cancelled
+A01617,P0798,D019,2025-11-23,Neurology,Completed
+A01618,P0184,D029,2025-11-08,Cardiology,Completed
+A01619,P0904,D008,2025-10-17,Neurology,Cancelled
+A01620,P0166,D024,2026-02-18,Dermatology,Cancelled
+A01621,P0022,D029,2025-05-08,General Medicine,Completed
+A01622,P0045,D018,2026-01-05,Orthopedics,Cancelled
+A01623,P0202,D026,2025-05-27,Dermatology,Completed
+A01624,P0874,D005,2026-05-02,Cardiology,Completed
+A01625,P0208,D027,2026-09-10,Dermatology,Completed
+A01626,P0694,D017,2025-12-29,Dermatology,Completed
+A01627,P0419,D007,2025-10-04,Orthopedics,Scheduled
+A01628,P0040,D002,2026-11-03,Dermatology,Scheduled
+A01629,P0445,D022,2026-04-17,Orthopedics,Completed
+A01630,P0029,D013,2025-11-02,Orthopedics,Cancelled
+A01631,P0477,D010,2025-01-21,Dermatology,Completed
+A01632,P0559,D012,2025-01-12,Dermatology,Cancelled
+A01633,P0522,D030,2025-06-08,Neurology,Scheduled
+A01634,P0283,D013,2025-06-18,Neurology,Completed
+A01635,P0767,D003,2026-05-31,Orthopedics,Completed
+A01636,P0597,D009,2025-12-24,Neurology,Completed
+A01637,P0255,D005,2026-12-15,Neurology,Completed
+A01638,P0435,D021,2026-01-21,Neurology,Scheduled
+A01639,P0109,D025,2026-10-07,Neurology,Completed
+A01640,P0924,D026,2026-01-30,Orthopedics,Completed
+A01641,P0754,D019,2025-09-13,Orthopedics,Completed
+A01642,P0288,D024,2026-05-26,Dermatology,Scheduled
+A01643,P0675,D013,2025-11-17,Neurology,Completed
+A01644,P0680,D019,2025-07-16,General Medicine,Cancelled
+A01645,P0610,D004,2025-12-04,Orthopedics,Completed
+A01646,P0055,D017,2026-04-20,Dermatology,Completed
+A01647,P0879,D017,2025-09-26,Cardiology,Completed
+A01648,P0956,D001,2026-05-18,Cardiology,Completed
+A01649,P0975,D017,2026-12-02,Orthopedics,Completed
+A01650,P0981,D022,2025-10-21,Neurology,Cancelled
+A01651,P0929,D012,2025-07-30,Orthopedics,Cancelled
+A01652,P0740,D017,2025-10-15,Cardiology,Completed
+A01653,P0057,D009,2026-08-22,Orthopedics,Completed
+A01654,P0466,D009,2025-05-08,Dermatology,Completed
+A01655,P0246,D004,2026-11-27,Dermatology,Completed
+A01656,P0220,D010,2025-10-23,Neurology,Cancelled
+A01657,P0831,D025,2026-08-24,Neurology,Cancelled
+A01658,P0813,D029,2026-07-16,Orthopedics,Cancelled
+A01659,P0523,D020,2026-07-14,Orthopedics,Completed
+A01660,P0737,D019,2026-10-12,Dermatology,Completed
+A01661,P0130,D019,2025-05-12,Neurology,Completed
+A01662,P0222,D015,2026-02-28,Dermatology,Scheduled
+A01663,P0861,D013,2025-03-12,General Medicine,Completed
+A01664,P0452,D019,2025-08-02,Neurology,Scheduled
+A01665,P0547,D024,2025-01-29,General Medicine,Completed
+A01666,P0463,D013,2026-05-03,Neurology,Completed
+A01667,P0203,D017,2026-03-10,Neurology,Cancelled
+A01668,P0827,D015,2026-06-13,Dermatology,Completed
+A01669,P0759,D009,2025-05-06,Dermatology,Completed
+A01670,P0684,D009,2025-08-26,Orthopedics,Completed
+A01671,P0354,D003,2026-04-28,Neurology,Scheduled
+A01672,P0644,D014,2026-08-14,Cardiology,Completed
+A01673,P0954,D022,2026-09-25,General Medicine,Scheduled
+A01674,P0650,D021,2025-02-22,General Medicine,Completed
+A01675,P0495,D030,2025-10-15,General Medicine,Completed
+A01676,P0271,D002,2025-01-08,Orthopedics,Completed
+A01677,P0523,D023,2026-08-08,General Medicine,Completed
+A01678,P0372,D024,2025-03-29,Orthopedics,Scheduled
+A01679,P0612,D014,2026-08-11,Cardiology,Scheduled
+A01680,P0046,D009,2025-04-22,Cardiology,Scheduled
+A01681,P0191,D011,2025-01-11,Neurology,Scheduled
+A01682,P0787,D021,2026-09-20,Neurology,Completed
+A01683,P0381,D026,2025-11-10,General Medicine,Completed
+A01684,P0433,D020,2025-10-31,Neurology,Scheduled
+A01685,P0544,D016,2026-04-07,Dermatology,Completed
+A01686,P0439,D020,2025-07-16,Neurology,Cancelled
+A01687,P0759,D003,2026-05-09,Dermatology,Completed
+A01688,P0246,D019,2025-11-03,Orthopedics,Completed
+A01689,P0759,D002,2025-07-14,Cardiology,Completed
+A01690,P0210,D029,2025-10-09,Orthopedics,Completed
+A01691,P0371,D027,2025-01-05,Cardiology,Completed
+A01692,P0588,D016,2025-08-04,General Medicine,Completed
+A01693,P0886,D012,2026-02-27,Dermatology,Completed
+A01694,P0233,D022,2025-04-09,General Medicine,Completed
+A01695,P0588,D020,2025-03-26,General Medicine,Completed
+A01696,P0065,D022,2026-04-14,Neurology,Completed
+A01697,P0076,D016,2025-11-02,Dermatology,Completed
+A01698,P0768,D008,2025-04-08,Cardiology,Cancelled
+A01699,P0719,D003,2026-06-18,General Medicine,Completed
+A01700,P0377,D009,2026-07-08,Dermatology,Completed
+A01701,P0623,D016,2025-01-25,Dermatology,Completed
+A01702,P0381,D013,2025-05-25,General Medicine,Completed
+A01703,P0278,D016,2025-09-22,General Medicine,Completed
+A01704,P0432,D009,2026-06-07,General Medicine,Completed
+A01705,P0312,D029,2025-02-22,Cardiology,Completed
+A01706,P0816,D012,2026-07-30,Cardiology,Completed
+A01707,P0412,D026,2025-08-17,General Medicine,Completed
+A01708,P0321,D012,2025-03-31,Neurology,Completed
+A01709,P0537,D014,2026-09-09,Orthopedics,Completed
+A01710,P0759,D019,2025-03-03,Cardiology,Completed
+A01711,P0274,D008,2025-04-03,Dermatology,Completed
+A01712,P0940,D007,2026-11-09,General Medicine,Cancelled
+A01713,P0464,D012,2026-01-06,General Medicine,Completed
+A01714,P0661,D025,2025-11-27,Orthopedics,Completed
+A01715,P0958,D005,2026-05-06,Dermatology,Completed
+A01716,P0432,D014,2026-03-26,Orthopedics,Completed
+A01717,P0200,D021,2026-03-15,Orthopedics,Completed
+A01718,P0748,D022,2025-01-17,Orthopedics,Cancelled
+A01719,P0007,D014,2026-01-29,General Medicine,Cancelled
+A01720,P0458,D003,2025-07-18,Neurology,Completed
+A01721,P0980,D001,2026-07-31,Orthopedics,Completed
+A01722,P0415,D015,2025-12-27,Dermatology,Scheduled
+A01723,P0685,D025,2025-03-30,Orthopedics,Completed
+A01724,P0526,D001,2026-09-25,Cardiology,Completed
+A01725,P0215,D027,2025-07-22,Neurology,Scheduled
+A01726,P0318,D021,2025-07-13,Dermatology,Completed
+A01727,P0524,D001,2026-10-31,Dermatology,Completed
+A01728,P0105,D011,2026-07-08,Dermatology,Completed
+A01729,P0415,D007,2026-09-06,General Medicine,Completed
+A01730,P0415,D029,2026-04-18,Dermatology,Completed
+A01731,P0835,D017,2026-10-13,Orthopedics,Completed
+A01732,P0124,D010,2025-03-24,Neurology,Completed
+A01733,P0843,D009,2026-03-05,Neurology,Completed
+A01734,P0411,D017,2025-07-29,General Medicine,Completed
+A01735,P0652,D001,2025-10-12,Orthopedics,Cancelled
+A01736,P0557,D008,2025-06-19,Dermatology,Completed
+A01737,P0300,D005,2025-05-27,Cardiology,Cancelled
+A01738,P0931,D019,2025-11-12,Cardiology,Completed
+A01739,P0225,D021,2026-10-18,Neurology,Completed
+A01740,P0037,D015,2026-03-30,Cardiology,Completed
+A01741,P0751,D005,2025-09-07,Dermatology,Completed
+A01742,P0622,D012,2025-11-06,Dermatology,Completed
+A01743,P0891,D026,2026-01-14,Orthopedics,Cancelled
+A01744,P0458,D007,2025-06-24,Neurology,Scheduled
+A01745,P0017,D005,2026-01-08,Orthopedics,Cancelled
+A01746,P0021,D004,2026-05-12,Cardiology,Completed
+A01747,P0434,D025,2025-06-23,Orthopedics,Completed
+A01748,P0250,D004,2026-02-22,Cardiology,Completed
+A01749,P0923,D018,2026-05-21,Cardiology,Completed
+A01750,P0119,D030,2026-01-06,Cardiology,Cancelled
+A01751,P0881,D020,2025-07-28,Cardiology,Scheduled
+A01752,P0217,D013,2026-01-31,Orthopedics,Completed
+A01753,P0120,D007,2026-07-21,Orthopedics,Scheduled
+A01754,P0275,D001,2025-06-08,Dermatology,Cancelled
+A01755,P0145,D005,2026-02-15,Orthopedics,Completed
+A01756,P0402,D029,2026-05-01,Cardiology,Scheduled
+A01757,P0331,D005,2025-08-18,Cardiology,Completed
+A01758,P0530,D001,2025-10-04,Dermatology,Completed
+A01759,P0538,D025,2026-09-27,General Medicine,Completed
+A01760,P0001,D013,2025-09-17,Neurology,Completed
+A01761,P0125,D011,2026-03-04,Neurology,Completed
+A01762,P0162,D022,2025-04-17,Neurology,Scheduled
+A01763,P0195,D016,2026-10-24,Neurology,Completed
+A01764,P0094,D028,2026-03-03,Neurology,Completed
+A01765,P0315,D015,2026-06-27,Orthopedics,Completed
+A01766,P0550,D022,2026-03-07,Dermatology,Completed
+A01767,P0309,D027,2025-09-11,Dermatology,Cancelled
+A01768,P0330,D014,2025-08-31,General Medicine,Completed
+A01769,P0470,D009,2026-05-16,Neurology,Scheduled
+A01770,P0549,D030,2026-09-06,Orthopedics,Completed
+A01771,P0331,D007,2025-04-02,Neurology,Completed
+A01772,P0222,D002,2026-08-27,Cardiology,Completed
+A01773,P0410,D018,2026-08-16,Neurology,Completed
+A01774,P0025,D030,2025-03-19,Neurology,Scheduled
+A01775,P0493,D003,2025-03-19,Orthopedics,Completed
+A01776,P0942,D026,2026-05-12,Cardiology,Completed
+A01777,P0398,D025,2026-08-25,Dermatology,Completed
+A01778,P0109,D028,2025-10-09,General Medicine,Scheduled
+A01779,P0708,D013,2026-04-03,General Medicine,Completed
+A01780,P0127,D008,2026-12-15,Cardiology,Cancelled
+A01781,P0194,D016,2025-08-19,Cardiology,Cancelled
+A01782,P0147,D005,2025-06-10,General Medicine,Completed
+A01783,P0884,D026,2026-12-10,General Medicine,Completed
+A01784,P0982,D020,2025-07-20,Orthopedics,Completed
+A01785,P0570,D015,2025-12-04,Neurology,Completed
+A01786,P0618,D016,2025-11-12,Orthopedics,Scheduled
+A01787,P0646,D022,2026-01-09,Orthopedics,Completed
+A01788,P0611,D016,2025-07-11,General Medicine,Cancelled
+A01789,P0545,D026,2026-04-30,Orthopedics,Completed
+A01790,P0987,D028,2026-05-10,Cardiology,Completed
+A01791,P0734,D029,2025-05-24,Dermatology,Cancelled
+A01792,P0089,D019,2025-12-10,Dermatology,Completed
+A01793,P0392,D023,2025-02-10,Neurology,Completed
+A01794,P0975,D010,2025-06-07,Cardiology,Completed
+A01795,P0404,D002,2026-12-06,Cardiology,Completed
+A01796,P0205,D013,2025-12-28,General Medicine,Cancelled
+A01797,P0869,D027,2026-03-21,Orthopedics,Completed
+A01798,P0624,D005,2026-09-27,Orthopedics,Scheduled
+A01799,P0563,D017,2026-05-25,General Medicine,Completed
+A01800,P0421,D006,2026-07-20,Cardiology,Completed
+A01801,P0125,D013,2026-05-24,Neurology,Completed
+A01802,P0384,D005,2025-12-23,General Medicine,Cancelled
+A01803,P0438,D023,2026-03-28,Orthopedics,Completed
+A01804,P0932,D025,2025-07-25,Cardiology,Completed
+A01805,P0308,D023,2026-09-28,Dermatology,Completed
+A01806,P0150,D022,2025-05-09,Cardiology,Completed
+A01807,P0428,D008,2026-09-24,Dermatology,Cancelled
+A01808,P0998,D016,2026-09-20,Dermatology,Completed
+A01809,P0483,D004,2025-04-12,General Medicine,Scheduled
+A01810,P0380,D012,2026-05-23,Orthopedics,Completed
+A01811,P0667,D016,2026-12-08,Neurology,Completed
+A01812,P0649,D021,2026-02-13,General Medicine,Completed
+A01813,P0300,D003,2025-09-01,Orthopedics,Cancelled
+A01814,P0968,D025,2026-09-20,Dermatology,Completed
+A01815,P0593,D014,2026-01-01,Cardiology,Completed
+A01816,P0058,D027,2025-03-28,Dermatology,Completed
+A01817,P0408,D016,2025-06-27,Orthopedics,Completed
+A01818,P0923,D017,2026-05-03,Neurology,Completed
+A01819,P0394,D021,2025-11-22,Dermatology,Scheduled
+A01820,P0568,D025,2025-06-04,Cardiology,Completed
+A01821,P0613,D005,2026-07-25,Dermatology,Completed
+A01822,P0705,D016,2025-03-28,General Medicine,Completed
+A01823,P0873,D001,2025-06-06,Orthopedics,Completed
+A01824,P0150,D015,2025-11-29,Cardiology,Completed
+A01825,P0517,D025,2025-01-29,Orthopedics,Scheduled
+A01826,P0534,D026,2025-10-04,Orthopedics,Completed
+A01827,P0153,D009,2026-10-12,Orthopedics,Cancelled
+A01828,P0674,D012,2026-11-03,Neurology,Completed
+A01829,P0119,D017,2026-09-15,Dermatology,Cancelled
+A01830,P0457,D012,2025-08-20,Neurology,Completed
+A01831,P0331,D006,2025-02-16,Orthopedics,Scheduled
+A01832,P0155,D010,2026-08-05,Orthopedics,Completed
+A01833,P0823,D013,2025-09-24,Dermatology,Completed
+A01834,P0245,D016,2026-06-19,Dermatology,Completed
+A01835,P0256,D028,2025-03-27,General Medicine,Completed
+A01836,P0855,D017,2026-04-22,Dermatology,Completed
+A01837,P0878,D012,2026-02-23,Dermatology,Completed
+A01838,P0035,D020,2026-10-20,General Medicine,Cancelled
+A01839,P0278,D024,2025-03-14,Neurology,Cancelled
+A01840,P0709,D013,2025-10-19,Neurology,Completed
+A01841,P0779,D015,2026-12-08,Orthopedics,Scheduled
+A01842,P1000,D007,2025-10-06,Orthopedics,Completed
+A01843,P0555,D026,2026-04-15,Dermatology,Completed
+A01844,P0008,D027,2025-04-25,Cardiology,Completed
+A01845,P0874,D006,2026-06-05,Cardiology,Completed
+A01846,P0162,D011,2025-07-16,Dermatology,Completed
+A01847,P0121,D009,2026-02-13,General Medicine,Completed
+A01848,P0675,D028,2026-09-21,Neurology,Completed
+A01849,P0604,D002,2026-04-17,Neurology,Completed
+A01850,P0060,D007,2025-12-05,Orthopedics,Cancelled
+A01851,P0170,D010,2025-05-16,Orthopedics,Completed
+A01852,P0590,D017,2025-09-01,Cardiology,Cancelled
+A01853,P0256,D008,2026-08-30,Orthopedics,Completed
+A01854,P0685,D017,2025-06-04,General Medicine,Completed
+A01855,P0412,D023,2026-04-14,Dermatology,Completed
+A01856,P0589,D025,2025-12-13,General Medicine,Cancelled
+A01857,P0475,D003,2025-08-18,Dermatology,Completed
+A01858,P0366,D005,2026-05-27,General Medicine,Completed
+A01859,P0343,D003,2025-09-16,Neurology,Cancelled
+A01860,P0698,D028,2025-07-24,Cardiology,Cancelled
+A01861,P0515,D020,2026-01-13,Cardiology,Completed
+A01862,P0595,D016,2026-06-26,General Medicine,Completed
+A01863,P0578,D024,2026-09-09,Dermatology,Completed
+A01864,P0208,D018,2026-03-26,Neurology,Completed
+A01865,P0914,D008,2026-04-18,General Medicine,Cancelled
+A01866,P0564,D016,2026-07-17,Neurology,Completed
+A01867,P0719,D022,2025-07-12,Orthopedics,Completed
+A01868,P0882,D002,2025-06-29,Neurology,Completed
+A01869,P0925,D019,2025-12-12,Cardiology,Completed
+A01870,P0667,D015,2026-03-27,Neurology,Completed
+A01871,P0788,D003,2026-04-07,Neurology,Completed
+A01872,P0472,D008,2025-04-20,Orthopedics,Completed
+A01873,P0738,D014,2026-07-12,Cardiology,Completed
+A01874,P0322,D011,2025-09-17,Neurology,Completed
+A01875,P0712,D009,2026-09-19,Orthopedics,Completed
+A01876,P0086,D020,2026-06-02,Neurology,Completed
+A01877,P0915,D013,2026-12-03,Dermatology,Completed
+A01878,P0245,D015,2026-03-28,Dermatology,Cancelled
+A01879,P0657,D024,2026-01-12,General Medicine,Scheduled
+A01880,P0012,D003,2025-05-15,General Medicine,Scheduled
+A01881,P0156,D011,2025-10-12,Neurology,Completed
+A01882,P0987,D003,2026-09-05,Dermatology,Completed
+A01883,P0834,D028,2025-09-30,Dermatology,Completed
+A01884,P0223,D006,2025-02-08,Orthopedics,Cancelled
+A01885,P0131,D025,2025-06-25,Dermatology,Completed
+A01886,P0815,D006,2026-03-01,Cardiology,Completed
+A01887,P0991,D010,2026-03-26,Neurology,Completed
+A01888,P0169,D019,2026-12-04,General Medicine,Completed
+A01889,P0664,D025,2026-10-29,General Medicine,Cancelled
+A01890,P0284,D006,2026-01-15,Cardiology,Completed
+A01891,P0745,D007,2026-01-31,Orthopedics,Completed
+A01892,P0419,D027,2026-07-26,Neurology,Scheduled
+A01893,P0126,D010,2025-02-04,Cardiology,Completed
+A01894,P0325,D007,2026-03-01,Cardiology,Completed
+A01895,P0539,D023,2025-12-05,Orthopedics,Completed
+A01896,P0799,D003,2026-07-14,Dermatology,Completed
+A01897,P0022,D027,2026-07-26,Orthopedics,Completed
+A01898,P0958,D027,2026-04-14,Neurology,Completed
+A01899,P0650,D026,2026-04-15,Dermatology,Scheduled
+A01900,P0876,D009,2026-05-09,Dermatology,Completed
+A01901,P0931,D004,2026-02-19,General Medicine,Completed
+A01902,P0154,D013,2025-06-12,Neurology,Completed
+A01903,P0094,D011,2025-07-23,Neurology,Scheduled
+A01904,P0777,D029,2026-06-14,Orthopedics,Completed
+A01905,P0188,D019,2026-03-18,Orthopedics,Scheduled
+A01906,P0148,D029,2025-06-19,Orthopedics,Completed
+A01907,P0469,D023,2026-09-19,General Medicine,Completed
+A01908,P0914,D022,2026-12-02,Cardiology,Cancelled
+A01909,P0796,D004,2026-03-24,Orthopedics,Completed
+A01910,P0518,D003,2025-06-12,Orthopedics,Completed
+A01911,P0197,D002,2026-11-01,Neurology,Scheduled
+A01912,P0337,D018,2025-06-18,Dermatology,Completed
+A01913,P0689,D007,2025-11-05,General Medicine,Completed
+A01914,P0158,D030,2026-09-06,Orthopedics,Scheduled
+A01915,P0525,D004,2026-01-07,Cardiology,Scheduled
+A01916,P0012,D029,2025-06-23,Cardiology,Scheduled
+A01917,P0326,D021,2025-02-27,Orthopedics,Scheduled
+A01918,P0248,D004,2025-09-15,Dermatology,Completed
+A01919,P0682,D002,2026-04-25,Neurology,Scheduled
+A01920,P0915,D012,2026-05-26,Neurology,Completed
+A01921,P0147,D011,2025-06-09,General Medicine,Completed
+A01922,P0798,D010,2025-04-24,Cardiology,Completed
+A01923,P0656,D016,2026-05-16,Cardiology,Cancelled
+A01924,P0970,D004,2025-04-24,Cardiology,Completed
+A01925,P0912,D004,2025-02-15,General Medicine,Cancelled
+A01926,P0101,D021,2025-12-14,Orthopedics,Completed
+A01927,P0744,D030,2026-02-12,Cardiology,Completed
+A01928,P0593,D009,2025-06-23,Neurology,Completed
+A01929,P0114,D028,2025-05-31,General Medicine,Completed
+A01930,P0258,D011,2025-06-18,Dermatology,Completed
+A01931,P0927,D011,2025-09-02,Neurology,Completed
+A01932,P0543,D003,2025-01-07,Neurology,Completed
+A01933,P0339,D013,2025-01-09,Cardiology,Completed
+A01934,P0321,D015,2025-09-22,Dermatology,Completed
+A01935,P0838,D020,2025-01-15,Cardiology,Completed
+A01936,P0284,D005,2025-08-16,Neurology,Completed
+A01937,P0159,D006,2026-02-19,Neurology,Completed
+A01938,P0574,D013,2025-01-23,Dermatology,Completed
+A01939,P0993,D003,2026-03-18,Dermatology,Completed
+A01940,P0184,D005,2026-03-20,Dermatology,Completed
+A01941,P0256,D019,2026-02-14,Neurology,Completed
+A01942,P0470,D029,2026-03-24,Neurology,Completed
+A01943,P0200,D018,2026-08-01,Neurology,Completed
+A01944,P0651,D005,2025-02-20,Cardiology,Completed
+A01945,P0254,D030,2025-05-01,Dermatology,Completed
+A01946,P0129,D016,2025-08-15,Orthopedics,Completed
+A01947,P0262,D022,2026-05-07,Orthopedics,Scheduled
+A01948,P0931,D006,2026-09-16,General Medicine,Completed
+A01949,P0935,D018,2026-10-18,Cardiology,Completed
+A01950,P0506,D003,2026-02-20,General Medicine,Scheduled
+A01951,P0401,D019,2025-10-20,Dermatology,Completed
+A01952,P0820,D007,2025-10-22,Neurology,Completed
+A01953,P0195,D028,2025-02-12,Dermatology,Scheduled
+A01954,P0654,D002,2025-11-29,Dermatology,Completed
+A01955,P0681,D020,2026-01-02,Neurology,Cancelled
+A01956,P0711,D005,2025-05-29,Neurology,Completed
+A01957,P0218,D021,2026-07-03,General Medicine,Completed
+A01958,P0717,D015,2026-08-03,Cardiology,Completed
+A01959,P0612,D030,2025-08-04,Cardiology,Completed
+A01960,P0876,D020,2026-10-15,Dermatology,Scheduled
+A01961,P0175,D012,2025-03-18,General Medicine,Completed
+A01962,P0614,D003,2026-10-13,Orthopedics,Completed
+A01963,P0830,D018,2026-07-03,Cardiology,Completed
+A01964,P0279,D014,2025-06-09,Orthopedics,Cancelled
+A01965,P0744,D002,2026-04-10,Neurology,Completed
+A01966,P0100,D018,2025-08-10,General Medicine,Cancelled
+A01967,P0719,D007,2026-07-26,Dermatology,Completed
+A01968,P0607,D008,2025-04-25,Neurology,Cancelled
+A01969,P0193,D001,2025-06-24,Dermatology,Completed
+A01970,P0067,D012,2025-08-08,Dermatology,Completed
+A01971,P0746,D007,2025-05-23,Dermatology,Completed
+A01972,P0242,D003,2025-08-26,Neurology,Completed
+A01973,P0498,D014,2026-03-07,Orthopedics,Completed
+A01974,P0061,D007,2026-03-29,Cardiology,Completed
+A01975,P0964,D005,2026-01-31,Orthopedics,Cancelled
+A01976,P0549,D015,2025-05-16,Neurology,Scheduled
+A01977,P0932,D002,2025-05-25,Orthopedics,Cancelled
+A01978,P0161,D030,2026-10-19,General Medicine,Scheduled
+A01979,P0206,D015,2025-06-29,General Medicine,Scheduled
+A01980,P0611,D030,2025-03-15,Orthopedics,Completed
+A01981,P0605,D027,2025-11-21,Dermatology,Completed
+A01982,P0791,D030,2025-01-05,Cardiology,Scheduled
+A01983,P0929,D017,2025-09-02,Orthopedics,Scheduled
+A01984,P0822,D013,2026-09-03,Dermatology,Scheduled
+A01985,P0141,D022,2025-07-10,Dermatology,Cancelled
+A01986,P0310,D003,2026-05-18,General Medicine,Completed
+A01987,P0914,D026,2025-12-16,Orthopedics,Scheduled
+A01988,P0549,D010,2025-09-11,General Medicine,Scheduled
+A01989,P0868,D001,2026-04-18,General Medicine,Completed
+A01990,P0564,D008,2026-03-02,Orthopedics,Scheduled
+A01991,P0050,D008,2025-08-16,Cardiology,Completed
+A01992,P0473,D001,2025-06-09,Neurology,Scheduled
+A01993,P0825,D021,2026-10-17,Dermatology,Completed
+A01994,P0656,D003,2025-05-01,Orthopedics,Scheduled
+A01995,P0133,D026,2026-11-17,General Medicine,Completed
+A01996,P0211,D014,2025-12-03,General Medicine,Completed
+A01997,P0855,D022,2026-12-13,Cardiology,Completed
+A01998,P0980,D011,2025-09-10,General Medicine,Completed
+A01999,P0753,D004,2026-02-08,Neurology,Completed
+A02000,P0099,D006,2026-03-16,General Medicine,Scheduled

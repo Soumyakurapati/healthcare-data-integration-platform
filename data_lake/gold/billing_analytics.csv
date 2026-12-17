@@ -1,0 +1,4 @@
+payment_status,bill_count,total_billed_amount
+Failed,86,447523
+Pending,371,1992465
+Paid,1543,8029109

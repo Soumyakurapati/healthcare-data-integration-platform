@@ -1,0 +1,76 @@
+city,gender,age_group,patient_count
+Pune,Male,19-35,8
+Mumbai,Other,19-35,10
+Mumbai,Other,51-65,10
+Bengaluru,Female,51-65,18
+Mumbai,Male,36-50,16
+Chennai,Male,19-35,7
+Bengaluru,Female,36-50,12
+Hyderabad,Male,19-35,12
+Hyderabad,Male,51-65,11
+Chennai,Male,Above 65,24
+Chennai,Other,19-35,14
+Hyderabad,Other,51-65,10
+Mumbai,Male,Above 65,13
+Pune,Female,36-50,12
+Bengaluru,Other,19-35,14
+Pune,Other,0-18,24
+Chennai,Female,36-50,19
+Mumbai,Female,Above 65,15
+Pune,Male,Above 65,23
+Mumbai,Female,19-35,10
+Pune,Female,51-65,9
+Mumbai,Other,Above 65,20
+Bengaluru,Other,36-50,8
+Hyderabad,Female,0-18,17
+Hyderabad,Other,36-50,8
+Chennai,Female,0-18,12
+Chennai,Male,36-50,18
+Pune,Female,Above 65,12
+Chennai,Male,51-65,10
+Chennai,Female,Above 65,11
+Pune,Other,36-50,6
+Hyderabad,Other,Above 65,25
+Mumbai,Female,0-18,13
+Mumbai,Female,36-50,11
+Chennai,Other,36-50,14
+Mumbai,Other,36-50,11
+Bengaluru,Other,0-18,14
+Chennai,Male,0-18,13
+Hyderabad,Male,Above 65,26
+Hyderabad,Male,0-18,11
+Pune,Other,Above 65,24
+Mumbai,Male,19-35,10
+Hyderabad,Other,0-18,17
+Hyderabad,Female,19-35,11
+Chennai,Female,19-35,14
+Bengaluru,Female,0-18,17
+Mumbai,Male,51-65,9
+Chennai,Other,0-18,14
+Bengaluru,Male,36-50,12
+Pune,Other,19-35,9
+Bengaluru,Male,19-35,13
+Pune,Male,36-50,17
+Hyderabad,Female,36-50,10
+Chennai,Other,51-65,9
+Mumbai,Male,0-18,11
+Pune,Other,51-65,13
+Chennai,Female,51-65,10
+Pune,Female,19-35,10
+Hyderabad,Female,51-65,10
+Bengaluru,Male,51-65,6
+Bengaluru,Male,Above 65,19
+Bengaluru,Female,19-35,11
+Bengaluru,Other,51-65,12
+Pune,Male,51-65,13
+Hyderabad,Other,19-35,6
+Hyderabad,Female,Above 65,17
+Mumbai,Other,0-18,12
+Chennai,Other,Above 65,15
+Bengaluru,Other,Above 65,12
+Pune,Male,0-18,16
+Bengaluru,Female,Above 65,20
+Mumbai,Female,51-65,16
+Pune,Female,0-18,13
+Bengaluru,Male,0-18,11
+Hyderabad,Male,36-50,10
